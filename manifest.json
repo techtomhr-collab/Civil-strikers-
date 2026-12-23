@@ -1,0 +1,31 @@
+{
+ "id": "./",
+ "name": "Civil Strikers",
+ "short_name": "Civil Strikers",
+ "description": "966 P.Way, Bridge and Works questions with explanations",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#1d2f6f",
+ "theme_color": "#1d2f6f",
+ "lang": "en",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
