@@ -310,11 +310,14 @@ if(window.CS)CS.user=()=>{setTimeout(dlink);const v=body.dataset.v;if(v==='h'||v
 
 boot().then(()=>{if(by.length){view('h',false);home();dlink()}});
 }
-</script><script>
+</script><style>#upd{position:fixed;z-index:8;left:12px;right:12px;bottom:calc(74px + env(safe-area-inset-bottom,0px));max-width:560px;margin:auto;background:var(--bg);color:var(--ink);border:2px solid var(--acc);border-radius:14px;padding:14px;box-shadow:0 6px 24px #0005;display:grid;gap:10px}#upd p,#upd ul{font-size:15px;color:var(--mut);margin:4px 0 0}#upd ul{padding-left:18px}#upd .tool{min-height:48px}body:is([data-v=run],[data-v=fin],[data-v=sol]) #upd{display:none}</style><div id="upd" role="status" hidden></div><script>
 {
 const box=document.getElementById('inst'),b=document.getElementById('ib'),h=document.getElementById('ih');let ev=null;
 const app=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-if('serviceWorker'in navigator){const had=navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&document.body.dataset.v!=='run')location.reload()})}
+if('serviceWorker'in navigator){const had=navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)note('<b>New update is ready</b><p>Update to get the latest tests and features. Your marks stay safe.</p>','Update now',()=>location.reload())});
+let lc=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lc>6e5){lc=Date.now();navigator.serviceWorker.getRegistration().then(r=>r&&r.update()).catch(()=>{})}})}
+function note(t,l,f){const u=document.getElementById('upd');u.innerHTML='<div>'+t+'</div><button class="tool main">'+l+'</button>';u.querySelector('button').onclick=f;u.hidden=false}
+try{const N='1',k='civil-strikers-news',o=localStorage.getItem(k);if(o!==N){if(o||localStorage.getItem('civil-strikers-tests')||localStorage.getItem('civil-strikers-uid'))note('<b>App updated</b><ul><li>New test, analysis and solution screens</li><li>% of students who answered each question correctly</li><li>Make your own test from your mistakes</li><li>Save and report questions, choose English or Hindi</li></ul>','OK',()=>{localStorage.setItem(k,N);document.getElementById('upd').hidden=true});else localStorage.setItem(k,N)}}catch{}
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;box.hidden=false;b.hidden=false;h.textContent='Works offline after installing.'});
 b.onclick=async()=>{if(!ev)return;ev.prompt();await ev.userChoice;ev=null;box.hidden=true};
 addEventListener('appinstalled',()=>box.hidden=true);

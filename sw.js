@@ -1,4 +1,4 @@
-const V='strikers-ea646c1a';
+const V='strikers-9a7ee55b';
 const FILES=["./", "auth.js", "icon-192.png", "icon-512.png", "manifest.json"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('strikers-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
