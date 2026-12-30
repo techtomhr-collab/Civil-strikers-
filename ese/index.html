@@ -152,6 +152,7 @@ const K='cs-ese-cbt-1';
 // S.a / S.r: practice answers and peeked questions, by id such as c2024-53. S.t: full tests, by c2024
 let S={p:'c',m:'s',s:{g:0,c:0},y:{g:2026,c:2026},yr:0,study:false,a:{},r:{},t:{}};
 try{const o=JSON.parse(localStorage.getItem(K)||'null');if(o)S={...S,...o}}catch(e){}
+/*link*/{const m=/^#([gc])(f|\d+)$/.exec(location.hash);if(m){S.p=m[1];S.m=m[2]==='f'?'f':'s';if(S.m==='s')S.s[S.p]=+m[2];S.yr=0;history.replaceState(null,'',location.pathname)}}
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
 let filt='',pg=0,run=false,last=0,tick=0,turn=0;
 const D={},wait={};
