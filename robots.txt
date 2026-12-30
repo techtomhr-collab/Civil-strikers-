@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://civilstrikers.com/sitemap.xml
