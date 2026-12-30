@@ -2,13 +2,13 @@
  "id": "./",
  "name": "Civil Strikers",
  "short_name": "Civil Strikers",
- "description": "966 P.Way, Bridge and Works questions with explanations",
+ "description": "Free practice and tests for civil engineering exams",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
  "orientation": "any",
- "background_color": "#1d2f6f",
- "theme_color": "#1d2f6f",
+ "background_color": "#fec20e",
+ "theme_color": "#15191c",
  "lang": "en",
  "icons": [
   {
