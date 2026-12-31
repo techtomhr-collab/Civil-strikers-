@@ -7,23 +7,27 @@
    "kind": "Exam date",
    "date": "2026-12-31",
    "title": "RRB NTPC Graduate CEN 06/2026: CBT-2 planned for the last week of April 2027",
-   "text": "Railway Recruitment Boards have issued a notice dated 31 December 2026. The second stage exam (CBT-2) for NTPC Graduate posts is tentatively planned for the last week of April 2027.",
+   "text": "The second stage exam (CBT-2) for 3,548 NTPC Graduate posts is planned for the last week of April 2027, as per an RRB notice of 31 December 2026.",
    "facts": [
     [
      "Recruitment",
      "CEN 06/2026, NTPC (Graduate)"
     ],
     [
-     "Exam",
-     "2nd stage Computer Based Test (CBT-2)"
+     "Posts",
+     "3,548"
     ],
     [
-     "Tentative time",
+     "CBT-2 (tentative)",
      "Last week of April 2027"
     ],
     [
      "Exact dates",
-     "Not announced yet"
+     "To be announced"
+    ],
+    [
+     "CBT-2 paper",
+     "120 questions, 90 minutes"
     ],
     [
      "Notice date",
@@ -32,37 +36,124 @@
    ],
    "body": [
     [
-     "h",
-     "What the notice says"
+     "p",
+     "If you are giving CBT-1 this season, you now know roughly when the next round will be. The dates themselves will come in a separate notice. RRB says it is telling the month early so that candidates can plan their study and travel."
     ],
     [
-     "ul",
+     "h",
+     "3,548 posts in four jobs"
+    ],
+    [
+     "t",
      [
-      "CBT-2 for NTPC Graduate posts is tentatively planned for the last week of April 2027.",
-      "A separate notice will give the exact dates once they are final.",
-      "The month is being told early so that candidates can plan study time and travel.",
-      "Selection is based on the computer based test and merit only. RRB warns candidates about touts and fake job promises."
+      "Post",
+      "Pay level",
+      "Starting pay",
+      "Posts"
+     ],
+     [
+      [
+       "Goods Train Manager",
+       "5",
+       "Rs 29,200",
+       "2,750"
+      ],
+      [
+       "Senior Clerk cum Typist",
+       "5",
+       "Rs 29,200",
+       "371"
+      ],
+      [
+       "Junior Accounts Assistant cum Typist",
+       "5",
+       "Rs 29,200",
+       "300"
+      ],
+      [
+       "Chief Commercial cum Ticket Supervisor",
+       "6",
+       "Rs 35,400",
+       "127"
+      ],
+      [
+       "Total",
+       "",
+       "",
+       "3,548"
+      ]
      ]
-    ],
-    [
-     "h",
-     "What is not in this notice"
     ],
     [
      "p",
-     "It does not give the exact exam dates, the exam city or the call letter date. It also does not say who has qualified for CBT-2. Wait for separate notices on these."
+     "More than three out of four posts are for Goods Train Manager. The Ticket Supervisor post pays the most but has only 127 seats."
     ],
     [
      "h",
-     "What you can do now"
+     "CBT-1 and CBT-2 side by side"
     ],
     [
-     "ol",
+     "t",
      [
-      "Plan your CBT-2 preparation for about 16 weeks, up to the last week of April.",
-      "Do not book travel yet, because the dates are not final.",
-      "Check the RRB website for the exact date notice."
+      "Subject",
+      "CBT-1 questions",
+      "CBT-2 questions"
+     ],
+     [
+      [
+       "General Awareness",
+       "40",
+       "50"
+      ],
+      [
+       "Mathematics",
+       "30",
+       "35"
+      ],
+      [
+       "General Intelligence and Reasoning",
+       "30",
+       "35"
+      ],
+      [
+       "Total",
+       "100",
+       "120"
+      ],
+      [
+       "Time",
+       "90 minutes",
+       "90 minutes"
+      ]
      ]
+    ],
+    [
+     "p",
+     "This is the pattern given in the RRB NTPC notifications. CBT-2 has 20 more questions in the same 90 minutes, so you get about 45 seconds for each one. A wrong answer costs one-third of a mark in both. General Awareness is the biggest part of both papers."
+    ],
+    [
+     "h",
+     "Minimum marks"
+    ],
+    [
+     "p",
+     "UR and EWS candidates need 40 percent, OBC (NCL) and SC 30 percent, and ST 25 percent. This only keeps you in the race. The real cut-off depends on the merit list of your RRB."
+    ],
+    [
+     "h",
+     "No typing test this time"
+    ],
+    [
+     "p",
+     "The Railway Ministry has removed the computer based typing skill test for the two typist posts. Typing will be checked after joining. After CBT-2, the next steps are document verification and the medical examination."
+    ],
+    [
+     "h",
+     "Who could apply"
+    ],
+    [
+     "p",
+     "Graduates aged 18 to 33 on 1 January 2027, with relaxation for reserved categories. Forms were open from 8 October to 6 November 2026, so no new application is possible now. RRB put up the CBT-1 call letter link on 19 December 2026."
     ]
    ],
    "sources": [
@@ -73,6 +164,18 @@
     [
      "RRB: Updates list (RRB Ajmer page)",
      "https://rrb.indianrailways.gov.in/ajmer"
+    ],
+    [
+     "Railway Ministry press release on CEN 06/2026 (PIB)",
+     "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2321873"
+    ],
+    [
+     "RRB: detailed notification CEN 06/2026 (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1791375679144CEN_06_2026_NTPC_G.pdf/examsDocuments"
+    ],
+    [
+     "RRB: NTPC notification CEN 06/2024 with the CBT pattern (PDF)",
+     "https://www.rrbcdg.gov.in/uploads/2024/06-NTPCUG/Detailed%20CEN%2006-2024%20NTPC.pdf"
     ]
    ],
    "checked": "2026-12-31"
@@ -108,8 +211,8 @@
    ],
    "body": [
     [
-     "h",
-     "Posts in each force"
+     "p",
+     "The Paper-I exam is over and its answer key came on 15 December. Candidates were waiting for the number of posts, and it is here now. It is still tentative, so a small change is possible before the final result."
     ],
     [
      "t",
@@ -172,11 +275,11 @@
     ],
     [
      "p",
-     "BSF has the most posts, 457. The SI (Fire) posts in CISF are for men only."
+     "BSF has the most posts, followed by Delhi Police and CRPF. The Fire posts of CISF are for men only."
     ],
     [
      "h",
-     "Category-wise posts"
+     "Posts by category"
     ],
     [
      "t",
@@ -238,25 +341,144 @@
      ]
     ],
     [
+     "p",
+     "Of these, 171 posts are kept for ex-servicemen: 21 in Delhi Police, 132 in the GD posts and 18 in CISF Fire."
+    ],
+    [
      "h",
-     "Ex-servicemen posts"
+     "What marks did it take last year?"
     ],
     [
      "p",
-     "Some of these posts are kept for ex-servicemen: 21 in Delhi Police (male), 132 in SI (GD) of CAPFs and 18 in CISF Fire. They are part of the totals above, not extra."
+     "For the 2025 exam, SSC called 44,067 men and 4,320 women for the physical test on these Paper-I marks out of 200:"
+    ],
+    [
+     "t",
+     [
+      "Category",
+      "Men",
+      "Women"
+     ],
+     [
+      [
+       "UR",
+       "119.48",
+       "128.02"
+      ],
+      [
+       "EWS",
+       "114.60",
+       "126.56"
+      ],
+      [
+       "OBC",
+       "115.03",
+       "124.22"
+      ],
+      [
+       "SC",
+       "88.95",
+       "100.92"
+      ],
+      [
+       "ST",
+       "89.06",
+       "95.20"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "This is the 2025 cut-off, given only for reference. The 2026 cut-off will depend on this year's paper and posts."
     ],
     [
      "h",
-     "What this means for you"
+     "Physical test"
     ],
     [
-     "ul",
+     "t",
      [
-      "The list is tentative, so the final number can go up or down.",
-      "The Paper-I result is not part of this notice.",
-      "The window to challenge the Paper-I answer key closed on 18 December 2026, 6 PM.",
-      "If you expect to clear Paper-I, keep preparing for Paper-II and the physical test."
+      "Event",
+      "Men",
+      "Women"
+     ],
+     [
+      [
+       "100 metre race",
+       "16 seconds",
+       "18 seconds"
+      ],
+      [
+       "Long run",
+       "1.6 km in 6 minutes 30 seconds",
+       "800 metres in 4 minutes"
+      ],
+      [
+       "Long jump",
+       "3.65 metres",
+       "2.7 metres"
+      ],
+      [
+       "High jump",
+       "1.2 metres",
+       "0.9 metre"
+      ],
+      [
+       "Shot put (16 lbs)",
+       "4.5 metres",
+       "Not asked"
+      ]
      ]
+    ],
+    [
+     "p",
+     "General height is 170 cm for men and 157 cm for women. ST men need 162.5 cm and women 154 cm, and there is relaxation for hill areas. Men also need a chest of 80 cm, 85 cm when expanded. The test carries no marks. You pass or you are out, so a daily run now is worth more than waiting for the result."
+    ],
+    [
+     "h",
+     "Paper-II is a different exam"
+    ],
+    [
+     "t",
+     [
+      "Subject",
+      "Questions",
+      "Marks"
+     ],
+     [
+      [
+       "English",
+       "100",
+       "200"
+      ],
+      [
+       "Reasoning",
+       "20",
+       "40"
+      ],
+      [
+       "General Knowledge",
+       "20",
+       "40"
+      ],
+      [
+       "Mathematics",
+       "20",
+       "40"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "English is almost two-thirds of the marks. It gets one full hour, and the other three subjects get 20 minutes each. A wrong answer costs 0.50 mark, double of Paper-I. SSC says it will also be harder than Paper-I."
+    ],
+    [
+     "h",
+     "Pay and eligibility"
+    ],
+    [
+     "p",
+     "Sub-Inspector is a Level 6 post, Rs 35,400 to Rs 1,12,400. Any graduate aged 20 to 25 on 1 August 2026 could apply, with 3 years more for OBC and 5 years more for SC and ST. For CISF Fire the age was 18 to 30, and a three year diploma in Civil, Mechanical, Electrical and some other branches was also accepted. NCC certificate holders get bonus marks: 5 percent for C, 3 percent for B and 2 percent for A."
     ]
    ],
    "sources": [
@@ -267,6 +489,14 @@
     [
      "SSC: Paper-I answer key notice (PDF)",
      "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf"
+    ],
+    [
+     "SSC: SI in Delhi Police and CAPFs 2026, full notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf"
+    ],
+    [
+     "SSC: 2025 Paper-I result and cut-off (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/write-up%20CPO%202025.pdf"
     ]
    ],
    "checked": "2026-12-31"
@@ -281,15 +511,15 @@
    "facts": [
     [
      "Exam",
-     "Grade C Stenographers Limited Departmental Competitive Examination, 2026"
+     "Grade C Stenographers LDCE, 2026"
     ],
     [
      "Who can apply",
-     "Departmental candidates only"
+     "Serving Grade D Stenographers only"
     ],
     [
-     "Old last date",
-     "31 December 2026, 11 PM"
+     "Vacancies",
+     "320 (tentative)"
     ],
     [
      "New last date (online)",
@@ -298,9 +528,21 @@
     [
      "Printed form must reach by",
      "29 January 2027, 6 PM"
+    ],
+    [
+     "Computer exam",
+     "February or March 2027, Delhi NCR"
     ]
    ],
    "body": [
+    [
+     "p",
+     "This exam is only for Stenographers Grade D who are already working in the central services named below. It is a way to move up to Grade C. If you are looking for the open SSC Stenographer exam, this is not that one."
+    ],
+    [
+     "p",
+     "It is the third extension. The form first closed on 8 December, then on 22 December, then on 31 December. SSC says the cadre departments asked for more time."
+    ],
     [
      "h",
      "New dates"
@@ -328,37 +570,144 @@
     ],
     [
      "h",
-     "Why the date changed"
+     "Vacancies"
     ],
     [
-     "p",
-     "SSC says the departments that control these cadres asked for more time. The exam notice first came on 17 November 2026. A notice of 21 December had already moved the last date to 31 December."
-    ],
-    [
-     "h",
-     "What has not changed"
-    ],
-    [
-     "p",
-     "All other terms of the 17 November notice stay the same."
-    ],
-    [
-     "h",
-     "What to do"
-    ],
-    [
-     "ol",
+     "t",
      [
-      "Read the 17 November notice and check that you are eligible. This is not an open recruitment.",
-      "Fill the online form before 15 January, 11 PM.",
-      "Take a printout and send it so that it reaches before the printed form date."
+      "Service",
+      "UR",
+      "SC",
+      "ST",
+      "Total"
+     ],
+     [
+      [
+       "Central Secretariat Stenographers Service",
+       "210",
+       "61",
+       "16",
+       "287"
+      ],
+      [
+       "Armed Forces Headquarters",
+       "7",
+       "4",
+       "3",
+       "14"
+      ],
+      [
+       "Railway Board Secretariat",
+       "7",
+       "1",
+       "0",
+       "8"
+      ],
+      [
+       "Indian Foreign Service Branch B",
+       "5",
+       "2",
+       "1",
+       "8"
+      ],
+      [
+       "Central Vigilance Commission",
+       "1",
+       "1",
+       "0",
+       "2"
+      ],
+      [
+       "Election Commission of India",
+       "1",
+       "0",
+       "0",
+       "1"
+      ]
      ]
+    ],
+    [
+     "p",
+     "That makes 320 posts, all tentative. The posts of ECI and CVC depend on a recruitment rule question that is still open."
+    ],
+    [
+     "h",
+     "How many years of service you need"
+    ],
+    [
+     "ul",
+     [
+      "Central Secretariat and Railway Board: 6 years of approved service in Grade D on 1 July 2026. For those who joined through an exam, 5 years of service can be enough if its result came at least 6 years before that date.",
+      "Foreign Service Branch B: 6 years (5 for those already in Grade D before the 2017 rules), plus the training set by the Ministry of External Affairs.",
+      "Armed Forces Headquarters: 3 years. The date for counting was moved to 1 July 2026 by a corrigendum."
+     ]
+    ],
+    [
+     "p",
+     "On 24 December SSC also added relaxation for Central Secretariat stenographers who were recruited through the 2018 and 2019 exams. If your service is a little short, read that addendum before you give up."
+    ],
+    [
+     "h",
+     "Exam pattern"
+    ],
+    [
+     "t",
+     [
+      "Part",
+      "What it has",
+      "Marks"
+     ],
+     [
+      [
+       "A",
+       "Computer exam: General Awareness 100, English 100, in 2 hours",
+       "200"
+      ],
+      [
+       "B",
+       "Shorthand test: 10 minutes dictation at 100 words per minute",
+       "200"
+      ],
+      [
+       "C",
+       "Service record (APAR)",
+       "100"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "In Part A, 0.25 mark is cut for a wrong answer and the level is Class 10. In Part B you get 40 minutes to type out the English dictation or 55 minutes for Hindi. Hindi must be typed in Mangal font, or the script will not be checked."
+    ],
+    [
+     "p",
+     "The computer exam is planned for February or March 2027 in Delhi NCR only."
+    ],
+    [
+     "h",
+     "Do not forget the paper copy"
+    ],
+    [
+     "p",
+     "The online form alone is not enough. The printout with documents has to go through your department to the SSC Northern Region office in New Delhi. Give your office enough days to verify and forward it."
     ]
    ],
    "sources": [
     [
      "SSC: important notice of 31 December 2026 (PDF)",
      "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_stenoldc2026_31122026.pdf"
+    ],
+    [
+     "SSC: full notice of 17 November 2026 (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+    ],
+    [
+     "SSC: corrigendum of 4 December 2026 (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf"
+    ],
+    [
+     "SSC: addendum of 24 December 2026 (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Addendum_StenoLDCE_26_24122026.pdf"
     ]
    ],
    "checked": "2026-12-31",
@@ -395,8 +744,12 @@
    ],
    "body": [
     [
+     "p",
+     "This is a promotion exam for Upper Division Clerks who have at least 6 years of service. The post is Assistant Section Officer in Level 7, Rs 44,900 to Rs 1,42,400. It has nothing to do with the ASO posts of SSC CGL."
+    ],
+    [
      "h",
-     "Posts and selection"
+     "Result in numbers"
     ],
     [
      "t",
@@ -426,11 +779,11 @@
     ],
     [
      "p",
-     "In the Central Secretariat Service, 299 of the 318 posts have no recommended candidate from this exam."
+     "Why are 299 posts of the Central Secretariat Service empty? Very few people took the exam. Only 65 candidates appeared on 23 August 2026, and 54 of them cleared Part-I. In the Central Secretariat Service 19 of the 21 who qualified are selected. In External Affairs it was a real fight, with 33 candidates for 8 posts, and that is why its last selected candidate has 325.50 marks."
     ],
     [
      "h",
-     "Category-wise posts"
+     "Posts by category"
     ],
     [
      "t",
@@ -460,32 +813,52 @@
     ],
     [
      "p",
-     "All selected candidates are shown against UR posts. In the Central Secretariat Service they include 5 SC candidates and 1 ST candidate. In External Affairs they include 2 SC candidates."
+     "All selected candidates are shown against UR posts. They include 5 SC and 1 ST candidates in the Central Secretariat Service and 2 SC candidates in External Affairs. The June notice had 23 posts in External Affairs. The final number is 8."
     ],
     [
      "h",
-     "How ties were settled"
+     "How the 400 marks were divided"
     ],
     [
-     "ol",
+     "t",
      [
-      "Marks in Paper-I",
-      "Marks in Paper-II",
-      "Date of birth, older candidate first",
-      "Names in alphabetical order"
+      "Part",
+      "What it has",
+      "Marks"
+     ],
+     [
+      [
+       "Paper-I",
+       "Government schemes, Constitution, parliamentary procedure, office procedure, noting and drafting, comprehension",
+       "150"
+      ],
+      [
+       "Paper-II",
+       "Service rules, financial rules, RTI Act, records management, precis",
+       "150"
+      ],
+      [
+       "Part-II",
+       "Service record (APAR)",
+       "100"
+      ]
      ]
+    ],
+    [
+     "p",
+     "Each paper was of 3 hours with 0.25 mark cut for a wrong answer. The pass mark was 45 out of 150 for UR and 37.50 for SC, ST and PwBD, separately in both papers."
+    ],
+    [
+     "p",
+     "For equal marks, SSC looked first at Paper-I, then Paper-II, then the older candidate, and last at the alphabetical order of names."
     ],
     [
      "h",
-     "What comes next"
+     "For the candidates"
     ],
     [
-     "ul",
-     [
-      "The list is provisional. Eligibility and identity will still be checked.",
-      "SSC will soon upload the marks of all candidates, qualified or not.",
-      "This was a departmental exam, so it does not affect SSC CGL posts or results."
-     ]
+     "p",
+     "The list is provisional till eligibility and identity are checked by the department. SSC will upload the marks of all candidates soon. There is no re-checking of marks in this exam."
     ]
    ],
    "sources": [
@@ -496,6 +869,14 @@
     [
      "SSC: final vacancies (PDF)",
      "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_departmental2025_31122026.pdf"
+    ],
+    [
+     "SSC: Part-I result of 18 December 2026 (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_18122026.pdf"
+    ],
+    [
+     "SSC: exam notice of 25 June 2026 (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_ASO_2026_06_25.pdf.pdf"
     ]
    ],
    "checked": "2026-12-31"
@@ -506,41 +887,41 @@
    "kind": "Exam date",
    "date": "2026-12-30",
    "title": "RRB ALP CEN 01/2026: CBT-2 on 2 and 3 February 2027, CBT-1 cut-off out",
-   "text": "The second stage exam for Assistant Loco Pilot is tentatively on 2 and 3 February 2027. The CBT-1 result, cut-off marks and score card are also out.",
+   "text": "Assistant Loco Pilot CBT-2 is tentatively on 2 and 3 February 2027. The CBT-1 result, cut-off and score card are out too.",
    "facts": [
     [
      "Recruitment",
-     "CEN 01/2026, Assistant Loco Pilot (ALP)"
+     "CEN 01/2026, Assistant Loco Pilot"
     ],
     [
-     "CBT-2 date (tentative)",
+     "Posts",
+     "14,627"
+    ],
+    [
+     "CBT-2 (tentative)",
      "2 and 3 February 2027"
+    ],
+    [
+     "CBT-2 paper",
+     "175 questions, 2 hours 30 minutes"
     ],
     [
      "CBT-1 was held",
      "3 to 5 November 2026"
     ],
     [
-     "Exam city link",
-     "About 10 days before the exam"
-    ],
-    [
-     "E-call letter",
-     "About 4 days before the exam"
-    ],
-    [
-     "CBT-1 score card",
-     "From 30 December 2026, for 15 days only"
+     "Score card",
+     "30 December 2026, for 15 days only"
     ]
    ],
    "body": [
     [
-     "h",
-     "CBT-1 cut-off for RRB Ajmer"
+     "p",
+     "About a month is left. CBT-2 is the exam that decides most of your ALP selection, because CBT-1 marks are not counted in the final merit."
     ],
     [
-     "p",
-     "These are normalised marks of candidates shortlisted for CBT-2. Every RRB has its own cut-off, so check the page of the RRB you applied to."
+     "h",
+     "RRB Ajmer cut-off for CBT-1"
     ],
     [
      "t",
@@ -576,33 +957,118 @@
      ]
     ],
     [
-     "h",
-     "How to check your result"
-    ],
-    [
-     "ol",
-     [
-      "Open the RRB website and choose your RRB.",
-      "Go to Exam Results and open the CEN 01/2026 result PDF.",
-      "Search your 14 digit roll number. The list is in number order, not in merit order.",
-      "For your marks, open the score card link and log in with your registration number and date of birth. Save a copy, because the link stays only for 15 days."
-     ]
+     "p",
+     "These are normalised marks out of 75. Each RRB has its own cut-off, so candidates of other boards should open the result PDF of their own RRB. The PDF lists roll numbers in number order, not by rank."
     ],
     [
      "h",
-     "Rules for the CBT-2 exam day"
+     "What CBT-2 looks like"
     ],
     [
-     "ul",
+     "t",
      [
-      "Bring the same photo identity document, in original, that you gave in the application. Without it you will not be allowed in the exam.",
-      "Keep your Aadhaar unlocked in the UIDAI system before you reach the centre, even if you verified Aadhaar while applying.",
-      "SC and ST candidates can download the travel authority from the same link as the exam city."
+      "",
+      "Part A",
+      "Part B"
+     ],
+     [
+      [
+       "Questions",
+       "100",
+       "75"
+      ],
+      [
+       "Time",
+       "90 minutes",
+       "60 minutes"
+      ],
+      [
+       "Subjects",
+       "Maths, Reasoning, Basic Science and Engineering",
+       "Your trade"
+      ],
+      [
+       "Pass mark",
+       "UR and EWS 40%, OBC and SC 30%, ST 25%",
+       "35% for everyone"
+      ],
+      [
+       "Counted in merit",
+       "Yes",
+       "No, only qualifying"
+      ]
      ]
     ],
     [
      "p",
-     "Being shortlisted for CBT-2 is provisional. It does not give a right to appointment."
+     "One-third of a mark is cut for each wrong answer in both parts. If you score below 35 percent in Part B, your Part A marks will not help you, so do not leave trade revision for the last week."
+    ],
+    [
+     "p",
+     "Basic Science and Engineering covers engineering drawing, units and measurements, mass, weight and density, work, power and energy, speed and velocity, heat and temperature, basic electricity, levers and simple machines, safety and health, environment and IT literacy."
+    ],
+    [
+     "h",
+     "Which trade paper do diploma and degree holders get?"
+    ],
+    [
+     "p",
+     "ITI candidates answer from their own trade. Diploma and degree holders pick one trade from the list for their branch:"
+    ],
+    [
+     "t",
+     [
+      "Branch",
+      "Trades you can choose"
+     ],
+     [
+      [
+       "Electrical",
+       "Electrician, Instrument Mechanic, Wireman, Armature and Coil Winder, Refrigeration and AC Mechanic"
+      ],
+      [
+       "Electronics",
+       "Electronics Mechanic, Mechanic (Radio and TV)"
+      ],
+      [
+       "Mechanical",
+       "Fitter, Mechanic (Motor Vehicle), Tractor Mechanic, Mechanic (Diesel), Turner, Machinist, Refrigeration and AC Mechanic, Millwright"
+      ],
+      [
+       "Automobile",
+       "Mechanic (Motor Vehicle), Tractor Mechanic, Mechanic (Diesel), Refrigeration and AC Mechanic"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "After CBT-2"
+    ],
+    [
+     "p",
+     "Candidates equal to 8 times the vacancies are called for the aptitude test (CBAT). You need a T-score of 42 in every test of the battery, and there is no relaxation for any category. There is no negative marking there. The final merit gives half weight to Part A of CBT-2 and half to CBAT. Document verification and the medical (A-1 standard) come last. Get your eyes checked early, because a candidate who fails the ALP medical is not given any other post."
+    ],
+    [
+     "h",
+     "Posts are now 14,627"
+    ],
+    [
+     "p",
+     "The notification of May had 11,127 posts. A corrigendum later raised this to 14,627. RRB Ajmer has 718 of them: 600 in North Western Railway and 118 in West Central Railway. The pay starts at Rs 19,900 in Level 2."
+    ],
+    [
+     "h",
+     "Papers and dates to remember"
+    ],
+    [
+     "ul",
+     [
+      "Exam city link: about 10 days before the exam. SC and ST candidates can download the travel pass there.",
+      "E-call letter: about 4 days before the exam.",
+      "Carry the original photo identity document you used in the form.",
+      "Keep Aadhaar unlocked before you reach the centre.",
+      "Save your CBT-1 score card now. The link opened on 30 December and stays for 15 days only."
+     ]
     ]
    ],
    "sources": [
@@ -617,6 +1083,14 @@
     [
      "RRB: Updates list (RRB Ajmer page)",
      "https://rrb.indianrailways.gov.in/ajmer"
+    ],
+    [
+     "RRB: detailed notification CEN 01/2026 (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1780467818641detail_cen_01_2026_eng.pdf/examsDocuments"
+    ],
+    [
+     "RRB: corrigendum with revised vacancies (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1794312643076Corrigendum_1_Eng.pdf/examsDocuments"
     ]
    ],
    "checked": "2026-12-31"
@@ -652,17 +1126,17 @@
    ],
    "body": [
     [
-     "h",
-     "Cut-off for RRB Ajmer (out of 100)"
+     "p",
+     "There is no second exam in this recruitment. If your roll number is in the list, only document verification (DV) and the medical examination are left. RRBs shortlist one candidate for each post, so everyone in this list has a real chance of a posting if papers and medical are in order."
     ],
     [
-     "p",
-     "NWR is North Western Railway and WCR is West Central Railway. A dash means the notice gives no mark there. The PDF also has cut-offs for ex-servicemen and candidates with disabilities."
+     "h",
+     "RRB Ajmer cut-off, trade by trade"
     ],
     [
      "t",
      [
-      "Cat. No.",
+      "Technician Grade III trade",
       "Railway",
       "UR",
       "SC",
@@ -672,7 +1146,7 @@
      ],
      [
       [
-       "6",
+       "6. Diesel Electrical",
        "NWR",
        "84.84001",
        "-",
@@ -681,7 +1155,7 @@
        "80.59521"
       ],
       [
-       "7",
+       "7. Diesel Mechanical",
        "NWR",
        "86.45694",
        "-",
@@ -690,7 +1164,7 @@
        "80.15873"
       ],
       [
-       "9",
+       "9. Electrical (GS)",
        "NWR",
        "87.79539",
        "86.08263",
@@ -699,7 +1173,7 @@
        "81.15425"
       ],
       [
-       "10",
+       "10. Electrical (TRD)",
        "NWR",
        "87.43105",
        "84.31034",
@@ -708,7 +1182,7 @@
        "-"
       ],
       [
-       "12",
+       "12. Fitter (OL)",
        "WCR",
        "81.07054",
        "72.0093",
@@ -717,7 +1191,7 @@
        "77.21089"
       ],
       [
-       "14",
+       "14. S and T",
        "NWR",
        "-",
        "98.63946",
@@ -726,7 +1200,7 @@
        "-"
       ],
       [
-       "14",
+       "14. S and T",
        "WCR",
        "98.63946",
        "87.29772",
@@ -735,7 +1209,7 @@
        "97.27891"
       ],
       [
-       "15",
+       "15. Welder (OL)",
        "WCR",
        "98.63946",
        "-",
@@ -744,7 +1218,7 @@
        "-"
       ],
       [
-       "16",
+       "16. Crane Driver",
        "NWR",
        "84.0136",
        "-",
@@ -753,7 +1227,7 @@
        "-"
       ],
       [
-       "18",
+       "18. Electrical (PU and WS)",
        "NWR",
        "85.21829",
        "84.53623",
@@ -762,7 +1236,7 @@
        "81.05611"
       ],
       [
-       "19",
+       "19. Fitter (PU and WS)",
        "NWR",
        "77.74756",
        "70.7483",
@@ -771,7 +1245,7 @@
        "72.78911"
       ],
       [
-       "20",
+       "20. Machinist (Workshop)",
        "NWR",
        "88.0367",
        "73.39316",
@@ -780,7 +1254,7 @@
        "-"
       ],
       [
-       "22",
+       "22. Millwright",
        "NWR",
        "48.71098",
        "34.8429",
@@ -789,7 +1263,7 @@
        "-"
       ],
       [
-       "23",
+       "23. Painter (Workshop)",
        "NWR",
        "53.40136",
        "-",
@@ -798,7 +1272,7 @@
        "-"
       ],
       [
-       "25",
+       "25. Welder (PU and WS)",
        "NWR",
        "80.61753",
        "64.74022",
@@ -810,25 +1284,74 @@
     ],
     [
      "p",
-     "Other RRBs have their own lists and cut-offs. Open the page of the RRB you applied to."
+     "Marks are normalised and out of 100. NWR is North Western Railway and WCR is West Central Railway. A dash means the notice gives no mark for that category. The S and T (signal and telecom) and Welder posts of WCR closed at 98.64 for UR, while Millwright in NWR closed at 48.71. The trade you hold made a very large difference."
+    ],
+    [
+     "p",
+     "Candidates of other RRBs should open the result PDF of their own board. The PDF also has cut-offs for ex-servicemen and candidates with disabilities."
     ],
     [
      "h",
-     "If your roll number is in the list"
+     "The posts"
     ],
     [
-     "ol",
+     "p",
+     "CEN 02/2026 came with 6,557 posts, of which 6,234 were Technician Grade III. RRB raised the number for Carriage and Wagon, Fitter (OL) and Welder (OL) in October. The largest groups in the first list were Fitter (PU and WS) with 1,109, Welder (PU and WS) with 584 and Carriage and Wagon with 501. Pay starts at Rs 19,900 in Level 2."
+    ],
+    [
+     "h",
+     "How the marks were made"
+    ],
+    [
+     "t",
      [
-      "Wait for the DV schedule notice. You will also get an email or SMS to download the e-call letter.",
-      "Before your DV, upload colour scans of your education, community, photo, signature and other certificates on the RRB document portal. The link opens as per the DV notice.",
-      "Carry the originals and two sets of self-attested A4 photocopies.",
-      "Certificates must be in the prescribed format, in English or Hindi.",
-      "Keep 3 to 4 days or more free, because the medical examination follows the DV and may be in another city."
+      "Subject",
+      "Marks"
+     ],
+     [
+      [
+       "General Science",
+       "40"
+      ],
+      [
+       "Mathematics",
+       "25"
+      ],
+      [
+       "General Intelligence and Reasoning",
+       "25"
+      ],
+      [
+       "General Awareness",
+       "10"
+      ],
+      [
+       "Total",
+       "100 marks in 90 minutes"
+      ]
      ]
     ],
     [
      "p",
-     "Candidates who are absent from DV or the medical examination lose their candidature. The shortlist is provisional."
+     "One-third of a mark was cut for each wrong answer. If two candidates have the same marks, the older one is placed higher."
+    ],
+    [
+     "h",
+     "Get ready for DV"
+    ],
+    [
+     "ul",
+     [
+      "The DV date will come in a separate notice. Your e-call letter link will come by email or SMS.",
+      "Scan your certificates in colour. They have to be uploaded on the RRB document portal before DV.",
+      "Take the originals and two sets of self-attested A4 photocopies.",
+      "Diploma or degree does not replace ITI or Act Apprenticeship in these posts unless the notification says so for your trade.",
+      "Keep 3 to 4 free days. The medical follows DV and may be in another city."
+     ]
+    ],
+    [
+     "p",
+     "A candidate who misses DV or the medical is out. The shortlist is provisional till then."
     ],
     [
      "h",
@@ -836,7 +1359,7 @@
     ],
     [
      "p",
-     "Log in from the RRB website with your registration number and date of birth. RRBs will not give score cards after 13 January 2027, so save a copy now."
+     "It is open from 30 December 2026, 6 PM, to 13 January 2027. Log in on the RRB website with your registration number and date of birth, and save a copy. RRBs will not give it later."
     ]
    ],
    "sources": [
@@ -847,6 +1370,10 @@
     [
      "RRB: Updates list (RRB Ajmer page)",
      "https://rrb.indianrailways.gov.in/ajmer"
+    ],
+    [
+     "RRB: detailed notification CEN 02/2026 (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1783081193700Detailed_CEN_02_20262.pdf/examsDocuments"
     ]
    ],
    "checked": "2026-12-31"
@@ -890,53 +1417,109 @@
    ],
    "body": [
     [
-     "h",
-     "This is an early notice"
+     "p",
+     "The last Group D recruitment, CEN 09/2025, had 22,195 posts. The new one is expected to have about 35,600, which is roughly 13,400 more."
     ],
     [
      "p",
-     "It only tells candidates what is coming, so that papers can be kept ready. The rules, conditions and eligibility will be in the detailed CEN 10/2026 on the RRB website. The dates and the number of posts are approximate and may change."
+     "What came on 30 December is only an early notice. The number and the dates can still change, and the full rules will be in the detailed CEN 10/2026."
     ],
     [
      "h",
-     "What is not given yet"
+     "What the exam was like last time"
+    ],
+    [
+     "p",
+     "The notice does not give the exam pattern yet. Until it comes, the pattern of CEN 09/2025 is the best guide for study:"
+    ],
+    [
+     "t",
+     [
+      "Subject",
+      "Questions"
+     ],
+     [
+      [
+       "General Intelligence and Reasoning",
+       "30"
+      ],
+      [
+       "General Science",
+       "25"
+      ],
+      [
+       "Mathematics",
+       "25"
+      ],
+      [
+       "General Awareness and Current Affairs",
+       "20"
+      ],
+      [
+       "Total",
+       "100 questions in 90 minutes"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Each question had 1 mark, and one-third was cut for a wrong answer. The pass mark was 40 percent for UR and EWS and 30 percent for OBC, SC and ST. Science was of Class 10 level."
+    ],
+    [
+     "h",
+     "Physical test last time"
+    ],
+    [
+     "t",
+     [
+      "",
+      "Male",
+      "Female"
+     ],
+     [
+      [
+       "Lift and carry for 100 metres",
+       "35 kg in 2 minutes",
+       "20 kg in 2 minutes"
+      ],
+      [
+       "Run 1,000 metres",
+       "4 minutes 15 seconds",
+       "5 minutes 40 seconds"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Both only had to be passed and gave no marks. Three candidates were called for each post. The weight test came first, and a candidate who failed it could not run. The running time is strict, so start practising now, not after the written result."
+    ],
+    [
+     "h",
+     "Age and fee last time"
     ],
     [
      "ul",
      [
-      "Age limit and relaxation",
-      "Qualification and medical standard for each post",
-      "Posts in each RRB and category",
-      "Exam date and fee"
+      "Age was 18 to 33 years, with 3 years more for OBC (NCL) and 5 years more for SC and ST.",
+      "Fee was Rs 500. It was Rs 250 for SC, ST, women, ex-servicemen, PwBD, transgender, minority and EBC candidates.",
+      "A part of the fee came back to candidates who sat in the CBT."
      ]
     ],
     [
      "p",
-     "Do not trust a post that gives these as final before the detailed notice is out."
+     "For the new recruitment, age will be counted on 1 January 2027. The age limit itself is not in the early notice."
     ],
     [
      "h",
-     "Correct your Aadhaar before the form opens"
+     "Fix your Aadhaar in these few days"
     ],
     [
-     "ul",
-     [
-      "RRB advises candidates to verify their details with Aadhaar while filling the form. Applications not verified with Aadhaar go through detailed checks at every stage, which causes delay.",
-      "Name and date of birth in Aadhaar should match your Class 10 certificate 100 percent.",
-      "Aadhaar should have your latest photo, fingerprints and iris."
-     ]
+     "p",
+     "Your name and date of birth in Aadhaar should match your Class 10 certificate fully. Your photo, fingerprints and iris should also be up to date. RRB says that forms not verified with Aadhaar will go through extra checks at each stage, and that means delay. An Aadhaar correction takes time, so do it before 5 January if you can."
     ],
     [
-     "h",
-     "What you can do now"
-    ],
-    [
-     "ol",
-     [
-      "Compare Aadhaar with your Class 10 certificate. If anything differs, get it corrected now.",
-      "Keep your certificates ready.",
-      "Read the detailed notice when it comes, then fill the form on rrbapply.gov.in."
-     ]
+     "p",
+     "The form will be filled only on rrbapply.gov.in."
     ]
    ],
    "sources": [
@@ -947,6 +1530,10 @@
     [
      "RRB: Updates list (RRB Ajmer page)",
      "https://rrb.indianrailways.gov.in/ajmer"
+    ],
+    [
+     "RRB: detailed notification of the last recruitment, CEN 09/2025 (PDF)",
+     "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf"
     ]
    ],
    "checked": "2026-12-31"
@@ -986,25 +1573,44 @@
    ],
    "body": [
     [
+     "p",
+     "PET is the first door for Group C jobs of the Uttar Pradesh government. UPSSSC uses the PET score to call candidates for its main exams, and this score is valid for three years."
+    ],
+    [
+     "p",
+     "The exam was held on three days, 25 October, 30 October and 1 November. Out of 35.41 lakh registered candidates, 24.45 lakh sat in it. Almost 11 lakh stayed away."
+    ],
+    [
      "h",
-     "How to see your score card"
+     "Download the score card"
     ],
     [
      "ol",
      [
-      "Open upsssc.gov.in.",
-      "Click Results on the home page.",
+      "Open upsssc.gov.in and click Results.",
       "Choose Preliminary Eligibility (PET) 2026 Result / Score Card.",
-      "Fill in the details asked and download the score card."
+      "Fill in the details asked, then download and save the PDF."
      ]
     ],
     [
      "p",
-     "The score card is also on the official mobile app of the commission."
+     "It is also on the official mobile app of the commission."
     ],
     [
      "h",
-     "Special remarks on some score cards"
+     "How the score is used"
+    ],
+    [
+     "p",
+     "For each recruitment, UPSSSC makes a merit list from the PET normalised score and calls candidates from the top for the main exam. So the same score can be enough for one post and too low for another."
+    ],
+    [
+     "p",
+     "The Junior Engineer list of the same day is a good example. The cut-off there was 4.27 in Mechanical and 6.25 in Electrical, on the PET 2025 score. Candidates with zero or negative marks were not called at all. You can read it in our Junior Engineer news."
+    ],
+    [
+     "h",
+     "If your score card has a remark"
     ],
     [
      "t",
@@ -1032,12 +1638,8 @@
      ]
     ],
     [
-     "h",
-     "What the PET score is used for"
-    ],
-    [
      "p",
-     "The commission uses the PET score to shortlist candidates for its main exams. For example, on the same day it shortlisted Junior Engineer candidates on their PET 2025 score. Keep your score card safe for three years."
+     "If your score card carries one of these remarks, read the notice on the UPSSSC website for your case."
     ]
    ],
    "sources": [
@@ -1083,6 +1685,10 @@
    ],
    "body": [
     [
+     "p",
+     "The cut-off is low, so most applicants with a positive PET score got through. The main exam will decide the selection. In Mechanical there are about 17 shortlisted candidates for each post. In Electrical there are about 46."
+    ],
+    [
      "h",
      "Cut-off"
     ],
@@ -1113,27 +1719,157 @@
     ],
     [
      "p",
-     "In Mechanical, candidates under horizontal reservation are counted in their own main category. Candidates with a zero or negative PET score were left out in both exams."
+     "Candidates under horizontal reservation, such as women and ex-servicemen, are counted in their own main category in Mechanical. Anyone with a zero or negative PET score was left out in both."
     ],
     [
      "h",
-     "How to check"
+     "Posts by category"
+    ],
+    [
+     "t",
+     [
+      "Exam",
+      "UR",
+      "SC",
+      "ST",
+      "OBC",
+      "EWS",
+      "Total"
+     ],
+     [
+      [
+       "JE Mechanical",
+       "439",
+       "319",
+       "15",
+       "285",
+       "98",
+       "1,156"
+      ],
+      [
+       "JE Electrical",
+       "177",
+       "78",
+       "7",
+       "85",
+       "33",
+       "380"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Where the Mechanical posts are"
+    ],
+    [
+     "t",
+     [
+      "Department and post",
+      "Posts"
+     ],
+     [
+      [
+       "Irrigation and Water Resources, Junior Engineer",
+       "304"
+      ],
+      [
+       "Irrigation and Water Resources, Junior Engineer (special selection)",
+       "154"
+      ],
+      [
+       "UPSRTC, Mechanic",
+       "270"
+      ],
+      [
+       "Public Works Department, Junior Engineer",
+       "264"
+      ],
+      [
+       "UPSRTC, Assistant Storekeeper",
+       "128"
+      ],
+      [
+       "Panchayati Raj, Assistant District Panchayat Raj Officer (Technical)",
+       "32"
+      ],
+      [
+       "Ground Water, Technical Assistant (special selection)",
+       "3"
+      ],
+      [
+       "Prisons, Instructor Machine",
+       "1"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "In Electrical, PWD alone has 231 of the 380 posts. UPSRTC has 56 Electrician posts, Rajkiya Nirman Nigam 46 and the Electrical Safety Directorate 34. The rest are in universities and smaller offices."
+    ],
+    [
+     "h",
+     "Pay"
+    ],
+    [
+     "p",
+     "Junior Engineer posts are in Level 6, Rs 35,400 to Rs 1,12,400. The UPSRTC posts of Mechanic, Electrician and Assistant Storekeeper are in the lower Rs 5,200 to Rs 20,200 band."
+    ],
+    [
+     "h",
+     "Main exam pattern"
+    ],
+    [
+     "p",
+     "One paper of 100 questions, 100 marks and 2 hours. A wrong answer costs 0.25 mark."
+    ],
+    [
+     "t",
+     [
+      "Part",
+      "Marks"
+     ],
+     [
+      [
+       "Your engineering branch",
+       "65"
+      ],
+      [
+       "Computer and information technology",
+       "15"
+      ],
+      [
+       "General information about Uttar Pradesh",
+       "20"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "In Mechanical, the 65 marks are split like this: Theory of Machines and Machine Design 15; Engineering Mechanics 10; Strength of Materials 10; Fluid Mechanics and Hydraulic Machines 10; and 5 each for Thermodynamics, IC Engines, Steam and Power Plant, and Refrigeration and Air Compression."
+    ],
+    [
+     "p",
+     "In Electrical there are 13 topics of 5 marks each. They include basic electrical engineering, magnetic circuits, AC fundamentals, measuring instruments, DC machines and transformers, alternators, generation and distribution, estimating and costing, switchgear and protection, utilisation of energy and basic electronics."
+    ],
+    [
+     "p",
+     "The 20 marks on Uttar Pradesh are the easiest to miss for candidates from other states."
+    ],
+    [
+     "h",
+     "See your result"
     ],
     [
      "ol",
      [
       "Open upsssc.gov.in and click Results.",
-      "Choose the shortlisting result for Advertisement 24-Exam/2026 (Mechanical) or 25-Exam/2026 (Electrical).",
-      "Fill in the details asked to see your result."
+      "Choose the shortlisting result of Advertisement 24-Exam/2026 (Mechanical) or 25-Exam/2026 (Electrical).",
+      "Fill in your details. The link is open till 19 January 2027."
      ]
     ],
     [
-     "h",
-     "What comes next"
-    ],
-    [
      "p",
-     "Shortlisted candidates can sit in the main exam. These two notices do not give the main exam date. Watch the UPSSSC notice board for it."
+     "The main exam date has not come yet."
     ]
    ],
    "sources": [
@@ -1161,10 +1897,6 @@
      "30 December 2026"
     ],
     [
-     "Notifications covered",
-     "8"
-    ],
-    [
      "First exam",
      "1 February 2027"
     ],
@@ -1173,18 +1905,22 @@
      "12 to 17 March 2027"
     ],
     [
-     "Mode",
-     "Computer based test"
+     "AEE posts",
+     "503 (provisional)"
     ],
     [
-     "Timings",
-     "9:00 to 11:30 AM and 2:00 to 4:30 PM"
+     "AEE pay",
+     "Rs 57,100 to Rs 1,47,760"
+    ],
+    [
+     "Mode",
+     "Computer based test"
     ]
    ],
    "body": [
     [
-     "h",
-     "All eight exams"
+     "p",
+     "Engineers who applied for AEE have about ten weeks. Seven smaller exams start even earlier, from 1 February. APPSC has written clearly that these exams will not be postponed."
     ],
     [
      "t",
@@ -1237,12 +1973,116 @@
      ]
     ],
     [
+     "p",
+     "All papers are computer based. The morning session is 9:00 to 11:30 AM and the afternoon session is 2:00 to 4:30 PM."
+    ],
+    [
      "h",
-     "AEE timetable"
+     "AEE: 503 posts"
+    ],
+    [
+     "t",
+     [
+      "Post code",
+      "Department",
+      "Posts"
+     ],
+     [
+      [
+       "1",
+       "Public Health and Municipal Engineering",
+       "21"
+      ],
+      [
+       "2",
+       "Panchayat Raj and Rural Development",
+       "100"
+      ],
+      [
+       "3",
+       "Rural Water Supply and Sanitation",
+       "73"
+      ],
+      [
+       "4",
+       "Roads and Buildings (Civil)",
+       "75"
+      ],
+      [
+       "5",
+       "Roads and Buildings (Electrical)",
+       "4"
+      ],
+      [
+       "6",
+       "Tribal Welfare",
+       "6"
+      ],
+      [
+       "7 and 8",
+       "Water Resources (Civil and Mechanical)",
+       "224"
+      ]
+     ]
     ],
     [
      "p",
-     "Paper I is General Studies and Mental Ability. Its slots are 12 March morning, 12 March afternoon and 13 March morning."
+     "The numbers are from the first notification of 13 October 2026 and are provisional. Most of the posts are open to civil engineers. The pay scale is Rs 57,100 to Rs 1,47,760. A degree in the right branch and an age of 18 to 44 years on 1 July 2026 were asked for."
+    ],
+    [
+     "h",
+     "AEE paper by paper"
+    ],
+    [
+     "t",
+     [
+      "Paper",
+      "Subject",
+      "Questions and marks",
+      "Time"
+     ],
+     [
+      [
+       "I",
+       "General Studies and Mental Ability",
+       "150",
+       "150 minutes"
+      ],
+      [
+       "II",
+       "Civil and Mechanical (common), or Electrical",
+       "150",
+       "150 minutes"
+      ],
+      [
+       "III",
+       "Your branch",
+       "150",
+       "150 minutes"
+      ],
+      [
+       "Total",
+       "",
+       "450",
+       ""
+      ]
+     ]
+    ],
+    [
+     "p",
+     "There is no screening test this time. Everyone sits in this one exam. One-third of the marks of a question is cut for a wrong answer, and marks will be normalised where a paper runs in more than one session."
+    ],
+    [
+     "p",
+     "For civil candidates, Paper II is shared with mechanical, so Strength of Materials and Fluid Mechanics with machinery need good time. Paper III Civil has building materials, structural analysis, steel structures, concrete and masonry structures, construction planning, water resources, environmental engineering, soil mechanics and foundations, and more."
+    ],
+    [
+     "h",
+     "AEE dates by post code"
+    ],
+    [
+     "p",
+     "Paper I is on 12 March morning, 12 March afternoon and 13 March morning."
     ],
     [
      "t",
@@ -1286,19 +2126,15 @@
     ],
     [
      "p",
-     "Where a paper has more than one slot, the notice does not say which candidate gets which slot. Your hall ticket should tell you."
+     "Where a paper has more than one slot, your hall ticket should tell you which one is yours. Note that Paper III comes before Paper II for all posts except Electrical."
     ],
     [
      "h",
-     "What you can do now"
+     "Computer test"
     ],
     [
-     "ol",
-     [
-      "Find your post code in your application.",
-      "Note the dates of all your papers. Paper III comes before Paper II for most AEE posts.",
-      "Plan travel and leave early, because APPSC has said the dates will not be moved."
-     ]
+     "p",
+     "The scheme also has a Computer Proficiency Test of 100 marks in 60 minutes on office software and typing. The pass mark is 40 for OC, 35 for BC and 30 for SC, ST and PwBD candidates."
     ]
    ],
    "sources": [
@@ -1348,12 +2184,12 @@
    ],
    "body": [
     [
-     "h",
-     "Cut-off marks, main list"
+     "p",
+     "The selection result came on 22 December. With this update, candidates can also see the marks of the written exam and the interview, and check their answers with the final key. The recruitment took a long time: the Civil paper was held on 30 July 2025, the written result came on 3 September 2026 and the interviews were from 7 to 18 December 2026."
     ],
     [
-     "p",
-     "These are total marks, written exam and interview together."
+     "h",
+     "Final cut-off"
     ],
     [
      "t",
@@ -1397,42 +2233,27 @@
     ],
     [
      "p",
-     "The cut-off was 66.63 in General, 48.61 in OBC and 102.89 in EWS for posts of the widow quota. RPSC notes that no widow candidate was available there, so other women were taken against these posts."
-    ],
-    [
-     "h",
-     "Marks at the top"
+     "These are total marks, with the written exam and the interview added. The gap between UR and SC women is more than 40 marks. Some posts were for widows, but no widow candidate was available, so other women were taken there. Those posts closed at 66.63 in General, 48.61 in OBC and 102.89 in EWS."
     ],
     [
      "p",
-     "The first rank has 161.86 marks in total: 148.86 in the written exam and 13 in the interview."
+     "The topper has 161.86 marks, 148.86 in the written exam and 13 in the interview. Most of the marks came from the written exam."
     ],
     [
      "h",
-     "Final answer keys"
+     "Six final answer keys"
     ],
     [
      "p",
-     "Final keys are out for these subjects:"
-    ],
-    [
-     "ul",
-     [
-      "Civil Engineering (exam held on 30 July 2025)",
-      "Mechanical Engineering",
-      "Electrical Engineering",
-      "Electronics and Communication Engineering",
-      "Computer Science Engineering",
-      "Information Technology Engineering"
-     ]
+     "Keys are out for Civil, Mechanical, Electrical, Electronics and Communication, Computer Science and Information Technology."
     ],
     [
      "h",
-     "Use the civil key for practice"
+     "A free practice paper for civil engineers"
     ],
     [
      "p",
-     "The Civil Engineering key has answers to all 150 questions. If you are preparing for Rajasthan JE or AE, solve the paper first and then check it with this key. The key follows the question paper on the RPSC website, so match the question numbers with that paper."
+     "The Civil key has all 150 answers. If you are preparing for Rajasthan JE or AE, download the question paper from the RPSC website, solve it with a timer and then open the key. Match the question numbers first, because the key follows the paper on the website and not your booklet series."
     ]
    ],
    "sources": [
@@ -1482,42 +2303,41 @@
    ],
    "body": [
     [
+     "p",
+     "Interviews for Junior Chemist in the Public Health Engineering Department (PHED), the department that looks after drinking water in Rajasthan, start on Wednesday, 6 January. The letter tells you your own day and time, so download it today and do not go by the first date."
+    ],
+    [
      "h",
-     "How to get your interview letter"
+     "Download your letter"
     ],
     [
      "ol",
      [
-      "Open the interview letter page of RPSC from the link below.",
+      "Open the interview letter page of RPSC. The link is at the end of this page.",
       "Find Junior Chemist, PHED in the list of 30 December 2026.",
-      "Open the link, enter your details and download the letter.",
-      "Note your own date and time. The interviews are spread over several days."
+      "Enter your details, download the letter and take a printout."
      ]
     ],
     [
      "h",
-     "What to carry"
-    ],
-    [
-     "p",
-     "RPSC asks every candidate to bring:"
+     "Keep these papers in one file"
     ],
     [
      "ul",
      [
       "A recent passport size colour photo",
-      "An original identity card with a recent, clear photo",
+      "An original identity card with a clear and recent photo",
       "All original certificates",
       "Photocopies of all certificates"
      ]
     ],
     [
      "p",
-     "RPSC says that a candidate who does not bring these can be stopped from giving the interview."
+     "RPSC says a candidate who does not bring them can be stopped from giving the interview. If your identity card has an old photo, get it changed before you travel."
     ],
     [
      "h",
-     "Other RPSC interviews in January 2027"
+     "Other interviews at RPSC this month"
     ],
     [
      "t",
@@ -1543,6 +2363,10 @@
        "18 to 29 January"
       ]
      ]
+    ],
+    [
+     "p",
+     "Civil engineers should note the last line. Assistant Engineer (Civil) 2024 interviews start on 18 January and go on till 29 January."
     ]
    ],
    "sources": [
@@ -1592,28 +2416,49 @@
    ],
    "body": [
     [
-     "h",
-     "Result"
-    ],
-    [
      "p",
-     "The main list has one candidate, from the OBC category. The total is 60.33 marks: 48.33 in the written exam and 12 in the interview. No cut-off is given for SC and ST."
+     "Deputy Commandant is an officer post in the Home Guard Department of Rajasthan. The written exam was on 11 January 2026, and the whole process ended with just one name on the main list."
     ],
     [
      "h",
-     "Final answer key"
+     "Marks of the selected candidate"
+    ],
+    [
+     "t",
+     [
+      "Stage",
+      "Marks"
+     ],
+     [
+      [
+       "Written exam",
+       "48.33"
+      ],
+      [
+       "Interview",
+       "12"
+      ],
+      [
+       "Total",
+       "60.33"
+      ]
+     ]
     ],
     [
      "p",
-     "The key is for the G.K. and G.S. paper, which has 150 questions. It follows the question paper on the RPSC website."
+     "The candidate is from the OBC category. The result gives no cut-off for SC and ST."
     ],
     [
      "h",
-     "Why it can help you"
+     "150 G.K. and G.S. questions with answers"
     ],
     [
      "p",
-     "If you are preparing for a Rajasthan exam, this is a recent RPSC paper of G.K. and G.S.. Solve it with a timer and check your answers with the final key."
+     "The final key is of the G.K. and G.S. paper. It is useful even if you never applied for this post, because it is a recent RPSC paper with checked answers. Take the question paper from the RPSC website, solve it in one sitting, and mark the questions on Rajasthan that you got wrong. Those are the topics to read again."
+    ],
+    [
+     "p",
+     "The key follows the paper on the RPSC website, so match the numbers with that paper."
     ]
    ],
    "sources": [
