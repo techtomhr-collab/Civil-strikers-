@@ -1,0 +1,68 @@
+{
+ "checked": "31 December 2026, 6:15 PM",
+ "items": [
+  {
+   "id": "upsc-advt-16-2026",
+   "tab": "upsc",
+   "kind": "Vacancy",
+   "date": "2026-12-24",
+   "title": "UPSC Advertisement 16/2026: 17 vacancies",
+   "text": "14 Veterinary Officers (Government of NCT of Delhi) and 3 Junior Scientific Officers in Psychology (Railway Board). Online forms open on 14 January 2027 and close on 3 February 2027.",
+   "source": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
+   "checked": "2026-12-31",
+   "last": "2027-02-03"
+  },
+  {
+   "id": "upsc-cbi-dsp-ldce-2027",
+   "tab": "upsc",
+   "kind": "Vacancy",
+   "date": "2026-12-16",
+   "title": "CBI (DSP) LDCE 2027: notification released",
+   "text": "This is a limited departmental exam, so it is not open to everyone. The last date to apply is 5 January 2027, 6 PM. The exam starts on 27 February 2027.",
+   "source": "https://www.upsc.gov.in/latest-updates/examinations/28234/",
+   "checked": "2026-12-31",
+   "last": "2027-01-05"
+  },
+  {
+   "id": "upsc-ies-iss-2026-marks",
+   "tab": "upsc",
+   "kind": "Result",
+   "date": "2026-12-14",
+   "title": "IES and ISS 2026: marks of selected candidates released",
+   "text": "UPSC has put up the marks of recommended candidates of the Indian Economic Service and Indian Statistical Service exams, 2026.",
+   "source": "https://www.upsc.gov.in/latest-updates/exam-documents/28797/",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "upsc-advt-15-2026",
+   "tab": "upsc",
+   "kind": "Vacancy",
+   "date": "2026-12-11",
+   "title": "UPSC Advertisement 15/2026: 8 Assistant Legislative Counsel posts",
+   "text": "The posts are in the Legislative Department, Ministry of Law and Justice. The last date to apply is 1 January 2027, 6 PM.",
+   "source": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
+   "checked": "2026-12-31",
+   "last": "2027-01-01"
+  },
+  {
+   "id": "upsc-ese-prelims-2027",
+   "tab": "upsc",
+   "kind": "Exam date",
+   "date": "2026-11-10",
+   "title": "ESE Prelims 2027 is on 31 January 2027",
+   "text": "UPSC uploaded the time table on 10 November 2026. The form closed on 6 October 2026.",
+   "source": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "upsc-cse-prelims-2027",
+   "tab": "upsc",
+   "kind": "Exam date",
+   "date": "2026-05-20",
+   "title": "Civil Services Prelims 2027: exam on 23 May 2027",
+   "text": "The UPSC calendar gives 13 January 2027 as the notification date. The Indian Forest Service prelims are on the same day.",
+   "source": "https://www.upsc.gov.in/examination-calendar/",
+   "checked": "2026-12-31"
+  }
+ ]
+}
