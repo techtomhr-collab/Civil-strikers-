@@ -11,7 +11,7 @@ const C=window.CS={mini:true,me:null,get:()=>({}),merge(){},clear(){},marks:()=>
  user(){if(C.me){asked=false;if(pend){const f=pend;pend=null;scrollTo(0,back);f()}}else if(pend&&!asked){asked=true;C.login(msg)}tell();if(C.me&&RK().length)flush()},
  shut(){pend=null;asked=false;scrollTo(0,back)},saved:tell};
 const load=()=>job||=new Promise((y,n)=>{if(!document.getElementById('lg'))document.body.insertAdjacentHTML('beforeend','<section id="lg"></section><div hidden><b id="ac"></b><b id="acn"></b><button id="ada"></button><button id="aco"></button><div id="adm"></div></div>');
- const s=document.createElement('script');s.src=root+'auth.js?v=05029499';s.onload=y;s.onerror=()=>{s.remove();job=null;n()};document.head.append(s)});
+ const s=document.createElement('script');s.src=root+'auth.js?v=7a70212c';s.onload=y;s.onerror=()=>{s.remove();job=null;n()};document.head.append(s)});
 window.csSave={in:inn,
  /* saved questions of one page as {id: subject} */
  list(p){const r={};if(inn())for(const[k,x]of Object.entries(box().v[p]||{}))if(x[0]!=null)r[k]=x[0];return r},
