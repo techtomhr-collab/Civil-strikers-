@@ -1,7 +1,7 @@
 /* Result PDF: builds a print page with the logo on top of every page and a light "Civil Strikers" behind the text.
    The browser's own "Save as PDF" writes the file, so Hindi text and formulas stay sharp. */
 (()=>{
-const root=document.currentScript.src.replace(/print\.js.*/,''),AB=['ABCD','abcd'];
+const root=document.currentScript.src.replace(/print\.js.*/,''),AB=['ABCDE','abcd'];
 const CSS=`#pr{display:none}
 .pdfb{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.pdfb .tool{flex:1 1 140px;width:auto;margin:0}.pdfb .tool:first-child{background:var(--y);border-color:var(--y);color:var(--k,#15191c)}.pdfh{font-size:14.5px;color:var(--mut);margin:4px 0 0}
 @page{size:A4;margin:10mm 11mm 14mm;@bottom-left{content:"civilstrikers.com";font:9pt Barlow,sans-serif;color:#666}@bottom-right{content:"Page " counter(page) " of " counter(pages);font:9pt Barlow,sans-serif;color:#666}}
@@ -20,14 +20,14 @@ html.pr #pr{display:block;position:relative;font:10.5pt/1.45 Barlow,Mukta,sans-s
 #pr .pt{font-weight:600;white-space:pre-line}#pr .pt.m{white-space:normal}#pr .pg2{font-size:8.5pt;color:#666}
 #pr .po{display:grid;grid-template-columns:1fr 1fr;gap:3px 14px;margin:5px 0 5px 32px;padding:0;list-style:none}#pr .po li{display:flex;gap:6px;padding:1px 6px;border:1px solid transparent;border-radius:5px;min-width:0}#pr .po li>b{flex:none}
 #pr .po .ok{border-color:#15803d;color:#0f5c2c;font-weight:600}#pr .po .bad{border-color:#c62828;color:#a31919}
-#pr .pv{margin:0 0 4px 32px;font-weight:700}#pr .pv.g{color:#0f6b31}#pr .pv.r{color:#b71c1c}#pr .pv.b{color:#555}
+#pr .po .on{border-color:#777;font-weight:600}#pr .pv{margin:0 0 4px 32px;font-weight:700}#pr .pv.g{color:#0f6b31}#pr .pv.r{color:#b71c1c}#pr .pv.b{color:#555}
 #pr .pe{margin-left:32px;font-size:9.8pt;overflow-wrap:anywhere}#pr .pe *{overflow:visible!important}#pr .pe ul{margin:0;padding-left:15px}#pr .pe li{padding:0;line-height:1.45}#pr .pe .y{font-weight:700;list-style:none;margin-left:-15px;padding:0}#pr .pe .y b{background:none}
 #pr .pe .cd,#pr .pe .bk,#pr .pe .nx,#pr .pe .an{background:none;break-inside:avoid;margin-top:6px}#pr .pe dl{font-size:9.2pt;line-height:1.3;border-bottom-width:1px}#pr .pe dl.d4{grid-template-columns:1.15fr 1fr 1.15fr 1fr}#pr .pe dt,#pr .pe dd{padding:2.5px 7px}#pr .pe .cd td,#pr .pe .cd th{padding:2.5px 9px!important;font-size:9.2pt;border-top:1px solid #ddd}#pr .pe .ch,#pr .pe .cb,#pr .pe .nh{padding:3px 9px;font-size:9.5pt}}`;
 document.head.append(Object.assign(document.createElement('style'),{textContent:CSS}));
-const V={r:'Right',w:'Wrong',l:'Left blank'},NM={'':'Full paper',r:'Right answers',w:'Wrong answers',l:'Left blank'};
+const V={r:'Right',w:'Wrong',l:'Left blank'},NM={'':'Full paper',r:'Right answers',w:'Wrong answers',l:'Left blank',e:'Not attempted (E)'};
 const inApp=/; wv\)|FBAN|FBAV|Instagram|Telegram|Line\//.test(navigator.userAgent)||typeof window.print!=='function';
 /* c: {r,w,l} counts */
-window.csPdfBar=c=>`<h3 style="margin-top:14px">Save as PDF</h3><div class="pdfb"><button class="tool" data-pdf="">Full paper</button>${[['w','Wrong answers'],['r','Right answers'],['l','Left blank']].filter(x=>c[x[0]]).map(x=>`<button class="tool" data-pdf="${x[0]}">${x[1]} (${c[x[0]]})</button>`).join('')}</div><p class="pdfh">${inApp?'Open this page in Chrome to save the PDF. This app does not allow it.':'In the next window choose “Save as PDF”.'}</p>`;
+window.csPdfBar=c=>`<h3 style="margin-top:14px">Save as PDF</h3><div class="pdfb"><button class="tool" data-pdf="">Full paper</button>${[['w','Wrong answers'],['r','Right answers'],['e','Not attempted (E)'],['l','Left blank']].filter(x=>c[x[0]]).map(x=>`<button class="tool" data-pdf="${x[0]}">${x[1]} (${c[x[0]]})</button>`).join('')}</div><p class="pdfh">${inApp?'Open this page in Chrome to save the PDF. This app does not allow it.':'In the next window choose “Save as PDF”.'}</p>`;
 let old='';
 const clean=()=>{const p=document.getElementById('pr');if(!p)return;p.remove();document.documentElement.classList.remove('pr');document.title=old};
 /* d: {title, facts:[[value,label]], math, qs:[{n, m:'r'|'w'|'l'|'', q, g, o:[{h,c}], v, e}]} ; q, o.h and e are ready HTML */
