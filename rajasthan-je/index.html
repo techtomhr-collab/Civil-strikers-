@@ -17,6 +17,7 @@ math{font-family:"CS Math","STIX Two Math",math;font-size:1.1em}math .b{font-wei
 .lb input,.fi{font:inherit;font-size:17px;min-height:48px;width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:6px 12px}.lb form .tool,.gg{min-height:50px;font-size:17px;border-radius:10px}.gg{border:1.5px solid var(--ind);background:var(--bg);color:var(--ink);font-weight:700;margin-top:6px}
 .or{color:var(--mut);font-size:14.5px;display:flex;gap:10px;align-items:center}.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}.lb .le{color:var(--bad);font-weight:600;font-size:15px}.lb .le:empty{display:none}.lb .le.g{color:var(--ok)}.lk{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}.lk button{min-height:44px;border:0;background:none;color:var(--ink);text-decoration:underline;font-weight:600;font-size:15px}.lb .pv{font-size:14px}
 .lb h1{font-family:"Barlow Condensed",Barlow,Mukta,sans-serif;font-weight:800;font-size:40px;line-height:1.06}.lb h2{font-size:26px}.lb .gg{border:1.5px solid var(--ink)}.lb .tool.main{background:var(--y);border-color:var(--y);color:var(--k)}body[data-l]{padding-bottom:0;background:var(--bg)}
+
 header{background:var(--y);color:var(--k)}
 .br{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .br img{width:60px;height:60px;border-radius:50%;border:3px solid #fff;flex:none}
@@ -224,7 +225,7 @@ $('qs').onclick=async e=>{const b=e.target.closest('button');if(!b||b.disabled)r
 $('pause').onclick=()=>{stop();save();cur=null;all();scrollTo(0,0)};
 $('submit').onclick=()=>{chk=true;exam();scrollTo(0,0)};
 $('tgl').onclick=()=>{const o=$('omr').classList.toggle('open');$('tgl').setAttribute('aria-expanded',o);$('tgl').textContent=o?'Hide question list':'Question list and answers'};
-addEventListener('pagehide',save);csSave.keep=save;
+addEventListener('pagehide',save);csSave.keep=save;addEventListener('hashchange',()=>{if(!run&&/^#[\w-]+$/.test(location.hash))location.reload()});
 csSave.on=()=>{S.v=csSave.list('raj');if(run)return;const y=scrollY;if(S.m==='t'&&!rev)modes();else all().then(()=>scrollTo(0,y))};
 all();
 }
