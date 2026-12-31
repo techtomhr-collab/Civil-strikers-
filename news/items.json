@@ -1,6 +1,82 @@
 {
- "checked": "31 December 2026, 6:45 PM",
+ "checked": "31 December 2026, 7:08 PM",
  "items": [
+  {
+   "id": "rrb-ntpc-graduate-cen-06-2026-cbt-2-april-2027",
+   "tab": "rrb",
+   "kind": "Exam date",
+   "date": "2026-12-31",
+   "title": "RRB NTPC Graduate CEN 06/2026: CBT-2 planned for the last week of April 2027",
+   "text": "Railway Recruitment Boards have issued a notice dated 31 December 2026. The second stage exam (CBT-2) for NTPC Graduate posts is tentatively planned for the last week of April 2027.",
+   "facts": [
+    [
+     "Recruitment",
+     "CEN 06/2026, NTPC (Graduate)"
+    ],
+    [
+     "Exam",
+     "2nd stage Computer Based Test (CBT-2)"
+    ],
+    [
+     "Tentative time",
+     "Last week of April 2027"
+    ],
+    [
+     "Exact dates",
+     "Not announced yet"
+    ],
+    [
+     "Notice date",
+     "31 December 2026"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "What the notice says"
+    ],
+    [
+     "ul",
+     [
+      "CBT-2 for NTPC Graduate posts is tentatively planned for the last week of April 2027.",
+      "A separate notice will give the exact dates once they are final.",
+      "The month is being told early so that candidates can plan study time and travel.",
+      "Selection is based on the computer based test and merit only. RRB warns candidates about touts and fake job promises."
+     ]
+    ],
+    [
+     "h",
+     "What is not in this notice"
+    ],
+    [
+     "p",
+     "It does not give the exact exam dates, the exam city or the call letter date. It also does not say who has qualified for CBT-2. Wait for separate notices on these."
+    ],
+    [
+     "h",
+     "What you can do now"
+    ],
+    [
+     "ol",
+     [
+      "Plan your CBT-2 preparation for about 16 weeks, up to the last week of April.",
+      "Do not book travel yet, because the dates are not final.",
+      "Check the RRB website for the exact date notice."
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "RRB notice: tentative schedule of CBT-2, CEN 06/2026 (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1798719598527Notice_regarding_tentative_schedule_of_CBT-2_exam_under_CEN_06_2026_(Eng).pdf/examsDocuments"
+    ],
+    [
+     "RRB: Updates list (RRB Ajmer page)",
+     "https://rrb.indianrailways.gov.in/ajmer"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
   {
    "id": "ssc-si-delhi-police-capf-2026-vacancies",
    "tab": "ssc",
@@ -425,51 +501,429 @@
    "checked": "2026-12-31"
   },
   {
-   "id": "rrb-group-d-cen-10-2026-indicative-notice",
+   "id": "rrb-alp-cen-01-2026-cbt-2-date-cbt-1-cut-off",
    "tab": "rrb",
-   "kind": "Vacancy",
+   "kind": "Exam date",
    "date": "2026-12-30",
-   "title": "RRB Group D (Level-1) CEN 10/2026: indicative notice is out",
-   "text": "Railway Recruitment Boards have listed a new recruitment, CEN 10/2026, with an indicative notice dated 30 December 2026. This is an early notice. The full notification comes separately.",
+   "title": "RRB ALP CEN 01/2026: CBT-2 on 2 and 3 February 2027, CBT-1 cut-off out",
+   "text": "The second stage exam for Assistant Loco Pilot is tentatively on 2 and 3 February 2027. The CBT-1 result, cut-off marks and score card are also out.",
    "facts": [
     [
      "Recruitment",
-     "CEN 10/2026, Level-1 (Group D)"
+     "CEN 01/2026, Assistant Loco Pilot (ALP)"
     ],
     [
-     "Notice type",
-     "Indicative notice"
+     "CBT-2 date (tentative)",
+     "2 and 3 February 2027"
     ],
     [
-     "Date on the RRB website",
-     "30 December 2026"
+     "CBT-1 was held",
+     "3 to 5 November 2026"
     ],
     [
-     "Full notification",
-     "Not yet on the RRB Ajmer list on 31 December 2026"
+     "Exam city link",
+     "About 10 days before the exam"
+    ],
+    [
+     "E-call letter",
+     "About 4 days before the exam"
+    ],
+    [
+     "CBT-1 score card",
+     "From 30 December 2026, for 15 days only"
     ]
    ],
    "body": [
     [
      "h",
-     "What is an indicative notice?"
+     "CBT-1 cut-off for RRB Ajmer"
     ],
     [
      "p",
-     "It is a short early notice that tells candidates a recruitment is coming. The complete rules are given in the detailed Centralised Employment Notice (CEN). Do not decide your eligibility before reading that."
+     "These are normalised marks of candidates shortlisted for CBT-2. Every RRB has its own cut-off, so check the page of the RRB you applied to."
+    ],
+    [
+     "t",
+     [
+      "Category",
+      "Cut-off"
+     ],
+     [
+      [
+       "UR",
+       "73.1758"
+      ],
+      [
+       "SC",
+       "56.57223"
+      ],
+      [
+       "ST",
+       "53.0419"
+      ],
+      [
+       "OBC",
+       "60.44444"
+      ],
+      [
+       "EWS",
+       "40.06429"
+      ],
+      [
+       "Ex-Servicemen",
+       "30.22979"
+      ]
+     ]
     ],
     [
      "h",
-     "What to check in the full notification"
+     "How to check your result"
+    ],
+    [
+     "ol",
+     [
+      "Open the RRB website and choose your RRB.",
+      "Go to Exam Results and open the CEN 01/2026 result PDF.",
+      "Search your 14 digit roll number. The list is in number order, not in merit order.",
+      "For your marks, open the score card link and log in with your registration number and date of birth. Save a copy, because the link stays only for 15 days."
+     ]
+    ],
+    [
+     "h",
+     "Rules for the CBT-2 exam day"
     ],
     [
      "ul",
      [
-      "Number of posts in your RRB zone and category",
-      "Age limit and the date on which age is counted",
-      "Qualification for each post",
-      "Medical standard for each post",
-      "Opening and closing dates of the form, and the fee"
+      "Bring the same photo identity document, in original, that you gave in the application. Without it you will not be allowed in the exam.",
+      "Keep your Aadhaar unlocked in the UIDAI system before you reach the centre, even if you verified Aadhaar while applying.",
+      "SC and ST candidates can download the travel authority from the same link as the exam city."
+     ]
+    ],
+    [
+     "p",
+     "Being shortlisted for CBT-2 is provisional. It does not give a right to appointment."
+    ]
+   ],
+   "sources": [
+    [
+     "RRB notice: tentative schedule of ALP CBT-2 (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1798691470870cbt2_schedule_Eng.pdf/examsDocuments"
+    ],
+    [
+     "RRB Ajmer: ALP CBT-1 result and cut-off (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments"
+    ],
+    [
+     "RRB: Updates list (RRB Ajmer page)",
+     "https://rrb.indianrailways.gov.in/ajmer"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rrb-technician-grade-3-cen-02-2026-result-cut-off",
+   "tab": "rrb",
+   "kind": "Result",
+   "date": "2026-12-30",
+   "title": "RRB Technician Grade III CEN 02/2026: result, cut-off and score card out",
+   "text": "RRBs have released the list of candidates shortlisted for document verification and medical examination for Technician Grade III. Score cards can be seen up to 13 January 2027.",
+   "facts": [
+    [
+     "Recruitment",
+     "CEN 02/2026, Technician Grade III"
+    ],
+    [
+     "Exam was held",
+     "6, 7, 8 and 9 October 2026"
+    ],
+    [
+     "Next stage",
+     "Document verification (DV) and medical examination"
+    ],
+    [
+     "Score card",
+     "30 December 2026, 6 PM, to 13 January 2027"
+    ],
+    [
+     "DV dates",
+     "Separate notice will come"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "Cut-off for RRB Ajmer (out of 100)"
+    ],
+    [
+     "p",
+     "NWR is North Western Railway and WCR is West Central Railway. A dash means the notice gives no mark there. The PDF also has cut-offs for ex-servicemen and candidates with disabilities."
+    ],
+    [
+     "t",
+     [
+      "Cat. No.",
+      "Railway",
+      "UR",
+      "SC",
+      "ST",
+      "OBC",
+      "EWS"
+     ],
+     [
+      [
+       "6",
+       "NWR",
+       "84.84001",
+       "-",
+       "-",
+       "-",
+       "80.59521"
+      ],
+      [
+       "7",
+       "NWR",
+       "86.45694",
+       "-",
+       "-",
+       "85.10003",
+       "80.15873"
+      ],
+      [
+       "9",
+       "NWR",
+       "87.79539",
+       "86.08263",
+       "79.58279",
+       "86.15333",
+       "81.15425"
+      ],
+      [
+       "10",
+       "NWR",
+       "87.43105",
+       "84.31034",
+       "-",
+       "97.27891",
+       "-"
+      ],
+      [
+       "12",
+       "WCR",
+       "81.07054",
+       "72.0093",
+       "-",
+       "80.8474",
+       "77.21089"
+      ],
+      [
+       "14",
+       "NWR",
+       "-",
+       "98.63946",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "14",
+       "WCR",
+       "98.63946",
+       "87.29772",
+       "-",
+       "-",
+       "97.27891"
+      ],
+      [
+       "15",
+       "WCR",
+       "98.63946",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "16",
+       "NWR",
+       "84.0136",
+       "-",
+       "72.81124",
+       "82.85578",
+       "-"
+      ],
+      [
+       "18",
+       "NWR",
+       "85.21829",
+       "84.53623",
+       "77.55397",
+       "-",
+       "81.05611"
+      ],
+      [
+       "19",
+       "NWR",
+       "77.74756",
+       "70.7483",
+       "70.04054",
+       "-",
+       "72.78911"
+      ],
+      [
+       "20",
+       "NWR",
+       "88.0367",
+       "73.39316",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "22",
+       "NWR",
+       "48.71098",
+       "34.8429",
+       "-",
+       "32.13312",
+       "-"
+      ],
+      [
+       "23",
+       "NWR",
+       "53.40136",
+       "-",
+       "-",
+       "-",
+       "-"
+      ],
+      [
+       "25",
+       "NWR",
+       "80.61753",
+       "64.74022",
+       "63.81682",
+       "78.14777",
+       "-"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Other RRBs have their own lists and cut-offs. Open the page of the RRB you applied to."
+    ],
+    [
+     "h",
+     "If your roll number is in the list"
+    ],
+    [
+     "ol",
+     [
+      "Wait for the DV schedule notice. You will also get an email or SMS to download the e-call letter.",
+      "Before your DV, upload colour scans of your education, community, photo, signature and other certificates on the RRB document portal. The link opens as per the DV notice.",
+      "Carry the originals and two sets of self-attested A4 photocopies.",
+      "Certificates must be in the prescribed format, in English or Hindi.",
+      "Keep 3 to 4 days or more free, because the medical examination follows the DV and may be in another city."
+     ]
+    ],
+    [
+     "p",
+     "Candidates who are absent from DV or the medical examination lose their candidature. The shortlist is provisional."
+    ],
+    [
+     "h",
+     "Score card"
+    ],
+    [
+     "p",
+     "Log in from the RRB website with your registration number and date of birth. RRBs will not give score cards after 13 January 2027, so save a copy now."
+    ]
+   ],
+   "sources": [
+    [
+     "RRB Ajmer: Technician Grade III result and cut-off (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1798611006422Result_and_Cut_Off_Marks_for_Candidates_Shortlisted_for_Document_Verification_of_Technician_Grade_III_under_CEN_02_2026.pdf/examsDocuments"
+    ],
+    [
+     "RRB: Updates list (RRB Ajmer page)",
+     "https://rrb.indianrailways.gov.in/ajmer"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rrb-group-d-cen-10-2026-indicative-notice",
+   "tab": "rrb",
+   "kind": "Vacancy",
+   "date": "2026-12-30",
+   "title": "RRB Group D (Level-1) CEN 10/2026: about 35,600 posts, form from 5 January",
+   "text": "Railway Recruitment Boards have announced about 35,600 Level-1 posts in an early notice dated 30 December 2026. The online form is expected from 5 January to 3 February 2027.",
+   "facts": [
+    [
+     "Recruitment",
+     "CEN 10/2026, various posts in Level-1 of the 7th CPC pay matrix"
+    ],
+    [
+     "Posts",
+     "About 35,600 (all RRBs)"
+    ],
+    [
+     "Form starts (tentative)",
+     "5 January 2027"
+    ],
+    [
+     "Last date (tentative)",
+     "3 February 2027, 23:59"
+    ],
+    [
+     "Pay",
+     "Rs 18,000"
+    ],
+    [
+     "Age counted on",
+     "1 January 2027"
+    ],
+    [
+     "Apply at",
+     "rrbapply.gov.in only"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "This is an early notice"
+    ],
+    [
+     "p",
+     "It only tells candidates what is coming, so that papers can be kept ready. The rules, conditions and eligibility will be in the detailed CEN 10/2026 on the RRB website. The dates and the number of posts are approximate and may change."
+    ],
+    [
+     "h",
+     "What is not given yet"
+    ],
+    [
+     "ul",
+     [
+      "Age limit and relaxation",
+      "Qualification and medical standard for each post",
+      "Posts in each RRB and category",
+      "Exam date and fee"
+     ]
+    ],
+    [
+     "p",
+     "Do not trust a post that gives these as final before the detailed notice is out."
+    ],
+    [
+     "h",
+     "Correct your Aadhaar before the form opens"
+    ],
+    [
+     "ul",
+     [
+      "RRB advises candidates to verify their details with Aadhaar while filling the form. Applications not verified with Aadhaar go through detailed checks at every stage, which causes delay.",
+      "Name and date of birth in Aadhaar should match your Class 10 certificate 100 percent.",
+      "Aadhaar should have your latest photo, fingerprints and iris."
      ]
     ],
     [
@@ -479,22 +933,17 @@
     [
      "ol",
      [
-      "Open the RRB website from the link below. In Updates, choose (10/2026) Indicative Notice.",
-      "Keep your photo, signature and certificates ready.",
-      "Check that your name and date of birth are the same in Aadhaar and in your Class 10 certificate.",
-      "Fill the form only on the official RRB application website."
+      "Compare Aadhaar with your Class 10 certificate. If anything differs, get it corrected now.",
+      "Keep your certificates ready.",
+      "Read the detailed notice when it comes, then fill the form on rrbapply.gov.in."
      ]
-    ],
-    [
-     "h",
-     "A word of caution"
-    ],
-    [
-     "p",
-     "Post numbers and dates are being shared on social media. We have not printed them here, because we could not open the notice file itself to confirm them. Read them in the official notice."
     ]
    ],
    "sources": [
+    [
+     "RRB indicative notice, CEN 10/2026 (PDF)",
+     "https://rrb.indianrailways.gov.in/-/image/1798608896046102026Level1-IndicativeNotice.pdf/examsDocuments"
+    ],
     [
      "RRB: Updates list (RRB Ajmer page)",
      "https://rrb.indianrailways.gov.in/ajmer"
@@ -503,114 +952,363 @@
    "checked": "2026-12-31"
   },
   {
-   "id": "rrb-updates-30-31-december-2026",
-   "tab": "rrb",
-   "kind": "Notice",
-   "date": "2026-12-31",
-   "title": "RRB updates: ALP exam schedule and results, Technician results and more",
-   "text": "The RRB website has new entries dated 30 and 31 December 2026. They include an exam schedule and results for ALP (CEN 01/2026), and results and document verification for Technician (CEN 02/2026).",
+   "id": "upsssc-pet-2026-result",
+   "tab": "state",
+   "kind": "Result",
+   "date": "2026-12-30",
+   "title": "UPSSSC PET 2026 result out: how to see your score card",
+   "text": "The Uttar Pradesh Subordinate Services Selection Commission has uploaded the result of the Preliminary Eligibility Test (PET) 2026. The score is valid for 3 years.",
    "facts": [
     [
-     "ALP, CEN 01/2026",
-     "Exam schedule and results, 30 December"
+     "Exam",
+     "PET 2026, Advertisement 16-Exam/2026"
     ],
     [
-     "Technician, CEN 02/2026",
-     "Results and document verification, 30 December"
+     "Exam was held",
+     "25 October, 30 October and 1 November 2026"
     ],
     [
-     "CEN 06/2026",
-     "Indicative notice, 31 December"
+     "Registered",
+     "35,41,297"
     ],
     [
-     "CEN 06/2024",
-     "Selection list, 31 December"
+     "Appeared",
+     "24,44,919"
+    ],
+    [
+     "Absent",
+     "10,96,378"
+    ],
+    [
+     "Score valid for",
+     "3 years from the date of upload"
     ]
    ],
    "body": [
     [
      "h",
-     "All new entries"
+     "How to see your score card"
+    ],
+    [
+     "ol",
+     [
+      "Open upsssc.gov.in.",
+      "Click Results on the home page.",
+      "Choose Preliminary Eligibility (PET) 2026 Result / Score Card.",
+      "Fill in the details asked and download the score card."
+     ]
+    ],
+    [
+     "p",
+     "The score card is also on the official mobile app of the commission."
+    ],
+    [
+     "h",
+     "Special remarks on some score cards"
     ],
     [
      "t",
      [
-      "Recruitment",
-      "What is new",
-      "Date"
+      "Remark",
+      "Candidates",
+      "Reason"
      ],
      [
       [
-       "CEN 06/2026",
-       "Indicative notice",
-       "31 December 2026"
+       "Cancelled",
+       "102",
+       "Question booklet number was not written, or was wrong, on the OMR sheet"
       ],
       [
-       "CEN 06/2024",
-       "Selection list",
-       "31 December 2026"
+       "Provisionally Allowed",
+       "1,504",
+       "Given provisional entry to the exam"
       ],
       [
-       "CEN 01/2026 (Assistant Loco Pilot)",
-       "Exam schedule",
-       "30 December 2026"
+       "Unfair Means",
+       "74",
+       "The notice gives only this remark"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "What the PET score is used for"
+    ],
+    [
+     "p",
+     "The commission uses the PET score to shortlist candidates for its main exams. For example, on the same day it shortlisted Junior Engineer candidates on their PET 2025 score. Keep your score card safe for three years."
+    ]
+   ],
+   "sources": [
+    [
+     "UPSSSC notice board: PET 2026 result, 30 December 2026",
+     "https://upsssc.gov.in/News.aspx?id=1"
+    ],
+    [
+     "UPSSSC: View Results",
+     "https://upsssc.gov.in/ResultsDire.aspx"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "upsssc-junior-engineer-2026-mains-shortlist-cut-off",
+   "tab": "state",
+   "kind": "Result",
+   "date": "2026-12-30",
+   "title": "UPSSSC Junior Engineer mains: Mechanical and Electrical shortlist and cut-off",
+   "text": "UPSSSC has shortlisted 20,133 candidates for the Junior Engineer (Mechanical) main exam and 17,629 for Junior Engineer (Electrical), based on the PET 2025 normalised score.",
+   "facts": [
+    [
+     "Mechanical",
+     "Advertisement 24-Exam/2026, 1,156 posts, 20,133 shortlisted"
+    ],
+    [
+     "Electrical",
+     "Advertisement 25-Exam/2026, 380 posts, 17,629 shortlisted"
+    ],
+    [
+     "Based on",
+     "PET 2025 normalised score"
+    ],
+    [
+     "Notice date",
+     "30 December 2026"
+    ],
+    [
+     "Result link open till",
+     "19 January 2027"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "Cut-off"
+    ],
+    [
+     "t",
+     [
+      "Exam",
+      "Category",
+      "PET 2025 normalised score"
+     ],
+     [
+      [
+       "JE Mechanical",
+       "UR, ST, OBC and EWS",
+       "4.27"
       ],
       [
-       "CEN 01/2026 (Assistant Loco Pilot)",
-       "Exam results",
-       "30 December 2026"
+       "JE Mechanical",
+       "SC",
+       "0.24"
       ],
       [
-       "CEN 02/2026 (Technician)",
-       "Exam results",
-       "30 December 2026"
-      ],
-      [
-       "CEN 02/2026 (Technician)",
-       "Document verification",
-       "30 December 2026"
-      ],
-      [
-       "CEN 10/2026 (Level-1)",
-       "Indicative notice",
-       "30 December 2026"
+       "JE Electrical",
+       "All shortlisted candidates",
+       "6.25"
       ]
      ]
     ],
     [
      "p",
-     "This is the list on the RRB Ajmer page. Results and document verification lists can differ for each RRB, so open the page of the RRB you applied to."
+     "In Mechanical, candidates under horizontal reservation are counted in their own main category. Candidates with a zero or negative PET score were left out in both exams."
     ],
     [
      "h",
-     "If you gave the ALP or Technician exam"
+     "How to check"
     ],
     [
      "ol",
      [
-      "Open the RRB website and choose your own RRB.",
-      "Look for your CEN number under Exam Results.",
-      "Search your roll number in the PDF.",
-      "If you are called for document verification, note the date, place and list of papers in the notice."
+      "Open upsssc.gov.in and click Results.",
+      "Choose the shortlisting result for Advertisement 24-Exam/2026 (Mechanical) or 25-Exam/2026 (Electrical).",
+      "Fill in the details asked to see your result."
      ]
     ],
     [
      "h",
-     "If you have an exam coming"
+     "What comes next"
     ],
     [
      "p",
-     "Check the Exam Schedule entry for your CEN number. The city slip and call letter come later as separate entries, so visit the page again before your exam."
+     "Shortlisted candidates can sit in the main exam. These two notices do not give the main exam date. Watch the UPSSSC notice board for it."
     ]
    ],
    "sources": [
     [
-     "RRB: Updates list (RRB Ajmer page)",
-     "https://rrb.indianrailways.gov.in/ajmer"
+     "UPSSSC notice board: Advertisements 24 and 25, 30 December 2026",
+     "https://upsssc.gov.in/News.aspx?id=1"
     ],
     [
-     "RRB Secunderabad: names of the CEN recruitments",
-     "https://rrbsecunderabad.gov.in/"
+     "UPSSSC: View Results",
+     "https://upsssc.gov.in/ResultsDire.aspx"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "appsc-aee-and-7-other-exam-dates-2027",
+   "tab": "state",
+   "kind": "Exam date",
+   "date": "2026-12-30",
+   "title": "APPSC exam dates 2027: AEE from 12 to 17 March, seven other exams from 1 February",
+   "text": "The Andhra Pradesh Public Service Commission has given the exam dates for eight notifications, including Assistant Executive Engineer (AEE). It says the exams will not be postponed.",
+   "facts": [
+    [
+     "Notice date",
+     "30 December 2026"
+    ],
+    [
+     "Notifications covered",
+     "8"
+    ],
+    [
+     "First exam",
+     "1 February 2027"
+    ],
+    [
+     "AEE exam",
+     "12 to 17 March 2027"
+    ],
+    [
+     "Mode",
+     "Computer based test"
+    ],
+    [
+     "Timings",
+     "9:00 to 11:30 AM and 2:00 to 4:30 PM"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "All eight exams"
+    ],
+    [
+     "t",
+     [
+      "Notification",
+      "Post",
+      "Exam dates"
+     ],
+     [
+      [
+       "24/2026",
+       "Industrial Promotion Officer",
+       "1 February"
+      ],
+      [
+       "08/2026",
+       "Assistant Environmental Engineer, Pollution Control Board",
+       "2 February"
+      ],
+      [
+       "21/2026",
+       "Analyst Grade-II, Pollution Control Board",
+       "3 February"
+      ],
+      [
+       "26/2026",
+       "Assistant Social Welfare Officer and Assistant Tribal Welfare Officer",
+       "8, 9 and 10 February"
+      ],
+      [
+       "20/2026",
+       "Assistant Statistical Officer",
+       "28 February"
+      ],
+      [
+       "23/2026",
+       "Executive Officer Grade-III, Endowments",
+       "1 to 5 March"
+      ],
+      [
+       "27/2026",
+       "Assistant Executive Engineers (AEE)",
+       "12 to 17 March"
+      ],
+      [
+       "25/2026",
+       "Hostel Welfare Officer Grade-II",
+       "23 March"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "AEE timetable"
+    ],
+    [
+     "p",
+     "Paper I is General Studies and Mental Ability. Its slots are 12 March morning, 12 March afternoon and 13 March morning."
+    ],
+    [
+     "t",
+     [
+      "Paper",
+      "For post codes",
+      "Slots"
+     ],
+     [
+      [
+       "Paper III, Civil and Mechanical (common)",
+       "2 and 6",
+       "13 March afternoon; 14 March morning and afternoon"
+      ],
+      [
+       "Paper II, Electrical",
+       "5",
+       "14 March morning"
+      ],
+      [
+       "Paper III, Electrical",
+       "5",
+       "14 March afternoon"
+      ],
+      [
+       "Paper III, Civil",
+       "1, 3, 4 and 7",
+       "15 March morning and afternoon; 16 March morning"
+      ],
+      [
+       "Paper III, Mechanical",
+       "8",
+       "15 March morning and afternoon"
+      ],
+      [
+       "Paper II, Civil and Mechanical (common)",
+       "1, 2, 3, 4, 6, 7 and 8",
+       "16 March afternoon; 17 March morning and afternoon"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Where a paper has more than one slot, the notice does not say which candidate gets which slot. Your hall ticket should tell you."
+    ],
+    [
+     "h",
+     "What you can do now"
+    ],
+    [
+     "ol",
+     [
+      "Find your post code in your application.",
+      "Note the dates of all your papers. Paper III comes before Paper II for most AEE posts.",
+      "Plan travel and leave early, because APPSC has said the dates will not be moved."
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "APPSC web note: exam schedule for eight notifications (PDF)",
+     "https://psc.ap.gov.in/Documents/NotificationDocuments/Eight_Notifications_Written_Examination_Webnote.pdf"
+    ],
+    [
+     "APPSC: Announcements",
+     "https://portal-psc.ap.gov.in/"
     ]
    ],
    "checked": "2026-12-31"
