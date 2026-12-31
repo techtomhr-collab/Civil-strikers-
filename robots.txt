@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://civilstrikers.com/sitemap.xml
+Sitemap: https://civilstrikers.com/news/sitemap.xml
