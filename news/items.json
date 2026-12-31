@@ -1,5 +1,5 @@
 {
- "checked": "31 December 2026, 6:15 PM",
+ "checked": "31 December 2026, 6:25 PM",
  "items": [
   {
    "id": "upsc-advt-16-2026",
@@ -62,6 +62,86 @@
    "title": "Civil Services Prelims 2027: exam on 23 May 2027",
    "text": "The UPSC calendar gives 13 January 2027 as the notification date. The Indian Forest Service prelims are on the same day.",
    "source": "https://www.upsc.gov.in/examination-calendar/",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rrb-je-cen-04-2026-schedule",
+   "tab": "rrb",
+   "kind": "Exam date",
+   "date": "2026-12-22",
+   "title": "RRB JE (CEN 04/2026): new exam schedule notice",
+   "text": "RRB lists a new exam schedule for CEN 04/2026, the JE, DMS and CMA recruitment, dated 22 December 2026. Open the Updates list on the RRB website to read your date.",
+   "source": "https://rrb.indianrailways.gov.in/ajmer",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "ssc-cht-2026-paper-2",
+   "tab": "ssc",
+   "kind": "Exam date",
+   "date": "2026-12-29",
+   "title": "Combined Hindi Translators Exam 2026: Paper-II on 20 January 2027",
+   "text": "SSC has fixed 20 January 2027 for the descriptive Paper-II.",
+   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/NOTICE_CHT2026_29122026.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "ssc-gd-2026-dme",
+   "tab": "ssc",
+   "kind": "Result",
+   "date": "2026-12-24",
+   "title": "Constable (GD) 2026: list for medical exam and document check",
+   "text": "SSC has released the result of the physical tests. Shortlisted candidates move to the Detailed Medical Examination and Document Verification.",
+   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_ctgd2026_24122026.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "ssc-steno-2026-cbe",
+   "tab": "ssc",
+   "kind": "Result",
+   "date": "2026-12-23",
+   "title": "Stenographer Grade C and D 2026: computer exam result",
+   "text": "For the skill test, 5,744 candidates qualified for Grade C and 18,666 for Grade D.",
+   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "ssc-je-2026-vacancies",
+   "tab": "ssc",
+   "kind": "Vacancy",
+   "date": "2026-10-08",
+   "title": "SSC JE 2026: 1,699 tentative vacancies",
+   "text": "This is the total of all branches. Civil posts include 343 in CPWD, 271 in Border Roads (men only) and 154 in MES.",
+   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rpsc-iti-vp-2024-civil-key",
+   "tab": "state",
+   "kind": "Answer key",
+   "date": "2026-12-30",
+   "title": "RPSC Vice Principal / Superintendent ITI 2024: final answer keys",
+   "text": "Final answer keys are out, Civil Engineering included.",
+   "source": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/E7329B45-4D4D-43AA-89E8-560FD73AF17B.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rpsc-ae-2024-civil-interview",
+   "tab": "state",
+   "kind": "Interview",
+   "date": "2026-12-18",
+   "title": "RPSC Assistant Engineer (Civil) 2024: interviews from 18 January",
+   "text": "Interviews for AE Civil run from 18 January to 29 January 2027. Interview letters will be put on the RPSC website.",
+   "source": "https://rpsc.rajasthan.gov.in/Static/PressNotes/2E2BBB1F-7B70-4A25-A28C-58E5B2D10F47.pdf",
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rpsc-ras-2026-mains-list",
+   "tab": "state",
+   "kind": "Result",
+   "date": "2026-12-21",
+   "title": "RAS 2026 prelims result: list for the main exam",
+   "text": "RPSC has released the provisional list of candidates who qualified for the main exam. The prelims were held on 6 December 2026.",
+   "source": "https://rpsc.rajasthan.gov.in/Static/Result/A17B4A5C196C4398B7AF55B72032616D.pdf",
    "checked": "2026-12-31"
   }
  ]
