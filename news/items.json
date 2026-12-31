@@ -1,147 +1,937 @@
 {
- "checked": "31 December 2026, 6:25 PM",
+ "checked": "31 December 2026, 6:45 PM",
  "items": [
   {
-   "id": "upsc-advt-16-2026",
-   "tab": "upsc",
+   "id": "ssc-si-delhi-police-capf-2026-vacancies",
+   "tab": "ssc",
    "kind": "Vacancy",
-   "date": "2026-12-24",
-   "title": "UPSC Advertisement 16/2026: 17 vacancies",
-   "text": "14 Veterinary Officers (Government of NCT of Delhi) and 3 Junior Scientific Officers in Psychology (Railway Board). Online forms open on 14 January 2027 and close on 3 February 2027.",
-   "source": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
-   "checked": "2026-12-31",
-   "last": "2027-02-03"
+   "date": "2026-12-31",
+   "title": "SSC SI in Delhi Police and CAPFs 2026: 1,871 tentative vacancies",
+   "text": "SSC has put up the tentative vacancy list for the Sub-Inspector exam 2026, as on 31 December 2026. CAPFs have 1,320 posts, Delhi Police 317 and CISF Fire 234.",
+   "facts": [
+    [
+     "Exam",
+     "Sub-Inspector in Delhi Police and CAPFs Examination, 2026"
+    ],
+    [
+     "Total posts",
+     "1,871 (tentative)"
+    ],
+    [
+     "Paper-I held on",
+     "23 to 28 November and 2 December 2026"
+    ],
+    [
+     "Paper-I answer key",
+     "Tentative key came on 15 December 2026"
+    ],
+    [
+     "Vacancy list as on",
+     "31 December 2026"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "Posts in each force"
+    ],
+    [
+     "t",
+     [
+      "Post",
+      "Male",
+      "Female",
+      "Total"
+     ],
+     [
+      [
+       "SI (Executive), Delhi Police",
+       205,
+       112,
+       317
+      ],
+      [
+       "SI (GD), CRPF",
+       225,
+       29,
+       254
+      ],
+      [
+       "SI (GD), BSF",
+       435,
+       22,
+       457
+      ],
+      [
+       "SI (GD), ITBP",
+       159,
+       28,
+       187
+      ],
+      [
+       "SI (GD), CISF",
+       200,
+       50,
+       250
+      ],
+      [
+       "SI (GD), SSB",
+       154,
+       18,
+       172
+      ],
+      [
+       "SI (Fire), CISF",
+       234,
+       "-",
+       234
+      ],
+      [
+       "Total",
+       "1,612",
+       259,
+       "1,871"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "BSF has the most posts, 457. The SI (Fire) posts in CISF are for men only."
+    ],
+    [
+     "h",
+     "Category-wise posts"
+    ],
+    [
+     "t",
+     [
+      "Post",
+      "UR",
+      "EWS",
+      "OBC",
+      "SC",
+      "ST",
+      "Total"
+     ],
+     [
+      [
+       "Delhi Police, male",
+       87,
+       20,
+       54,
+       30,
+       14,
+       205
+      ],
+      [
+       "Delhi Police, female",
+       47,
+       11,
+       30,
+       16,
+       8,
+       112
+      ],
+      [
+       "CAPFs, male",
+       542,
+       118,
+       280,
+       163,
+       70,
+       "1,173"
+      ],
+      [
+       "CAPFs, female",
+       59,
+       20,
+       39,
+       20,
+       9,
+       147
+      ],
+      [
+       "CISF Fire, male",
+       74,
+       17,
+       75,
+       52,
+       16,
+       234
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Ex-servicemen posts"
+    ],
+    [
+     "p",
+     "Some of these posts are kept for ex-servicemen: 21 in Delhi Police (male), 132 in SI (GD) of CAPFs and 18 in CISF Fire. They are part of the totals above, not extra."
+    ],
+    [
+     "h",
+     "What this means for you"
+    ],
+    [
+     "ul",
+     [
+      "The list is tentative, so the final number can go up or down.",
+      "The Paper-I result is not part of this notice.",
+      "The window to challenge the Paper-I answer key closed on 18 December 2026, 6 PM.",
+      "If you expect to clear Paper-I, keep preparing for Paper-II and the physical test."
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "SSC: tentative vacancies for SI 2026 (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/TentativeVacancy/Tentative_vacancies_SICPO2026_31122026.pdf"
+    ],
+    [
+     "SSC: Paper-I answer key notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf"
+    ]
+   ],
+   "checked": "2026-12-31"
   },
   {
-   "id": "upsc-cbi-dsp-ldce-2027",
-   "tab": "upsc",
+   "id": "ssc-steno-grade-c-ldce-2026-last-date",
+   "tab": "ssc",
    "kind": "Vacancy",
-   "date": "2026-12-16",
-   "title": "CBI (DSP) LDCE 2027: notification released",
-   "text": "This is a limited departmental exam, so it is not open to everyone. The last date to apply is 5 January 2027, 6 PM. The exam starts on 27 February 2027.",
-   "source": "https://www.upsc.gov.in/latest-updates/examinations/28234/",
+   "date": "2026-12-31",
+   "title": "SSC Grade C Stenographer LDCE 2026: last date is now 15 January 2027",
+   "text": "SSC has given more time for the departmental Grade C Stenographer exam. Online forms can be filled up to 15 January 2027, 11 PM. The earlier last date was 31 December 2026.",
+   "facts": [
+    [
+     "Exam",
+     "Grade C Stenographers Limited Departmental Competitive Examination, 2026"
+    ],
+    [
+     "Who can apply",
+     "Departmental candidates only"
+    ],
+    [
+     "Old last date",
+     "31 December 2026, 11 PM"
+    ],
+    [
+     "New last date (online)",
+     "15 January 2027, 11 PM"
+    ],
+    [
+     "Printed form must reach by",
+     "29 January 2027, 6 PM"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "New dates"
+    ],
+    [
+     "t",
+     [
+      "Step",
+      "New date"
+     ],
+     [
+      [
+       "Online application",
+       "15 January 2027, 11 PM"
+      ],
+      [
+       "Printed application",
+       "29 January 2027, 6 PM"
+      ],
+      [
+       "Printed application from abroad, Andaman and Nicobar, Lakshadweep",
+       "5 February 2027, 6 PM"
+      ]
+     ]
+    ],
+    [
+     "h",
+     "Why the date changed"
+    ],
+    [
+     "p",
+     "SSC says the departments that control these cadres asked for more time. The exam notice first came on 17 November 2026. A notice of 21 December had already moved the last date to 31 December."
+    ],
+    [
+     "h",
+     "What has not changed"
+    ],
+    [
+     "p",
+     "All other terms of the 17 November notice stay the same."
+    ],
+    [
+     "h",
+     "What to do"
+    ],
+    [
+     "ol",
+     [
+      "Read the 17 November notice and check that you are eligible. This is not an open recruitment.",
+      "Fill the online form before 15 January, 11 PM.",
+      "Take a printout and send it so that it reaches before the printed form date."
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "SSC: important notice of 31 December 2026 (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_stenoldc2026_31122026.pdf"
+    ]
+   ],
    "checked": "2026-12-31",
-   "last": "2027-01-05"
+   "last": "2027-01-15"
   },
   {
-   "id": "upsc-ies-iss-2026-marks",
-   "tab": "upsc",
+   "id": "ssc-aso-ldce-2025-final-result",
+   "tab": "ssc",
    "kind": "Result",
-   "date": "2026-12-14",
-   "title": "IES and ISS 2026: marks of selected candidates released",
-   "text": "UPSC has put up the marks of recommended candidates of the Indian Economic Service and Indian Statistical Service exams, 2026.",
-   "source": "https://www.upsc.gov.in/latest-updates/exam-documents/28797/",
+   "date": "2026-12-31",
+   "title": "SSC ASO LDCE 2025: final result out, 27 candidates selected",
+   "text": "SSC has declared the final result of the Assistant Section Officer / Assistant Grade departmental exam 2025. There were 326 posts, but only 27 candidates are recommended.",
+   "facts": [
+    [
+     "Exam",
+     "Assistant Section Officer / Assistant Grade LDCE, 2025"
+    ],
+    [
+     "Computer exam held on",
+     "23 August 2026"
+    ],
+    [
+     "Part-I result",
+     "18 December 2026"
+    ],
+    [
+     "Final result",
+     "31 December 2026"
+    ],
+    [
+     "Selected",
+     "27 candidates for 326 posts"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "Posts and selection"
+    ],
+    [
+     "t",
+     [
+      "Service",
+      "Posts",
+      "Qualified Part-I",
+      "Selected",
+      "Marks of last selected"
+     ],
+     [
+      [
+       "Central Secretariat Service (DoPT)",
+       318,
+       21,
+       19,
+       "182.75"
+      ],
+      [
+       "Ministry of External Affairs (Cadre Cell)",
+       8,
+       33,
+       8,
+       "325.50"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "In the Central Secretariat Service, 299 of the 318 posts have no recommended candidate from this exam."
+    ],
+    [
+     "h",
+     "Category-wise posts"
+    ],
+    [
+     "t",
+     [
+      "Service",
+      "UR",
+      "SC",
+      "ST",
+      "Total"
+     ],
+     [
+      [
+       "Central Secretariat Service",
+       187,
+       74,
+       57,
+       318
+      ],
+      [
+       "Ministry of External Affairs",
+       8,
+       "-",
+       "-",
+       8
+      ]
+     ]
+    ],
+    [
+     "p",
+     "All selected candidates are shown against UR posts. In the Central Secretariat Service they include 5 SC candidates and 1 ST candidate. In External Affairs they include 2 SC candidates."
+    ],
+    [
+     "h",
+     "How ties were settled"
+    ],
+    [
+     "ol",
+     [
+      "Marks in Paper-I",
+      "Marks in Paper-II",
+      "Date of birth, older candidate first",
+      "Names in alphabetical order"
+     ]
+    ],
+    [
+     "h",
+     "What comes next"
+    ],
+    [
+     "ul",
+     [
+      "The list is provisional. Eligibility and identity will still be checked.",
+      "SSC will soon upload the marks of all candidates, qualified or not.",
+      "This was a departmental exam, so it does not affect SSC CGL posts or results."
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "SSC: final result notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20result%20writeup_2025_3122026.pdf"
+    ],
+    [
+     "SSC: final vacancies (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_departmental2025_31122026.pdf"
+    ]
+   ],
    "checked": "2026-12-31"
   },
   {
-   "id": "upsc-advt-15-2026",
-   "tab": "upsc",
-   "kind": "Vacancy",
-   "date": "2026-12-11",
-   "title": "UPSC Advertisement 15/2026: 8 Assistant Legislative Counsel posts",
-   "text": "The posts are in the Legislative Department, Ministry of Law and Justice. The last date to apply is 1 January 2027, 6 PM.",
-   "source": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
-   "checked": "2026-12-31",
-   "last": "2027-01-01"
-  },
-  {
-   "id": "upsc-ese-prelims-2027",
-   "tab": "upsc",
-   "kind": "Exam date",
-   "date": "2026-11-10",
-   "title": "ESE Prelims 2027 is on 31 January 2027",
-   "text": "UPSC uploaded the time table on 10 November 2026. The form closed on 6 October 2026.",
-   "source": "https://www.upsc.gov.in/active-examinations/engineering-services-preliminary-examination-2027/",
-   "checked": "2026-12-31"
-  },
-  {
-   "id": "upsc-cse-prelims-2027",
-   "tab": "upsc",
-   "kind": "Exam date",
-   "date": "2026-05-20",
-   "title": "Civil Services Prelims 2027: exam on 23 May 2027",
-   "text": "The UPSC calendar gives 13 January 2027 as the notification date. The Indian Forest Service prelims are on the same day.",
-   "source": "https://www.upsc.gov.in/examination-calendar/",
-   "checked": "2026-12-31"
-  },
-  {
-   "id": "rrb-je-cen-04-2026-schedule",
+   "id": "rrb-group-d-cen-10-2026-indicative-notice",
    "tab": "rrb",
-   "kind": "Exam date",
-   "date": "2026-12-22",
-   "title": "RRB JE (CEN 04/2026): new exam schedule notice",
-   "text": "RRB lists a new exam schedule for CEN 04/2026, the JE, DMS and CMA recruitment, dated 22 December 2026. Open the Updates list on the RRB website to read your date.",
-   "source": "https://rrb.indianrailways.gov.in/ajmer",
-   "checked": "2026-12-31"
-  },
-  {
-   "id": "ssc-cht-2026-paper-2",
-   "tab": "ssc",
-   "kind": "Exam date",
-   "date": "2026-12-29",
-   "title": "Combined Hindi Translators Exam 2026: Paper-II on 20 January 2027",
-   "text": "SSC has fixed 20 January 2027 for the descriptive Paper-II.",
-   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/NOTICE_CHT2026_29122026.pdf",
-   "checked": "2026-12-31"
-  },
-  {
-   "id": "ssc-gd-2026-dme",
-   "tab": "ssc",
-   "kind": "Result",
-   "date": "2026-12-24",
-   "title": "Constable (GD) 2026: list for medical exam and document check",
-   "text": "SSC has released the result of the physical tests. Shortlisted candidates move to the Detailed Medical Examination and Document Verification.",
-   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_ctgd2026_24122026.pdf",
-   "checked": "2026-12-31"
-  },
-  {
-   "id": "ssc-steno-2026-cbe",
-   "tab": "ssc",
-   "kind": "Result",
-   "date": "2026-12-23",
-   "title": "Stenographer Grade C and D 2026: computer exam result",
-   "text": "For the skill test, 5,744 candidates qualified for Grade C and 18,666 for Grade D.",
-   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
-   "checked": "2026-12-31"
-  },
-  {
-   "id": "ssc-je-2026-vacancies",
-   "tab": "ssc",
    "kind": "Vacancy",
-   "date": "2026-10-08",
-   "title": "SSC JE 2026: 1,699 tentative vacancies",
-   "text": "This is the total of all branches. Civil posts include 343 in CPWD, 271 in Border Roads (men only) and 154 in MES.",
-   "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/JE_Tentative_Vacancy_08102026.pdf",
-   "checked": "2026-12-31"
-  },
-  {
-   "id": "rpsc-iti-vp-2024-civil-key",
-   "tab": "state",
-   "kind": "Answer key",
    "date": "2026-12-30",
-   "title": "RPSC Vice Principal / Superintendent ITI 2024: final answer keys",
-   "text": "Final answer keys are out, Civil Engineering included.",
-   "source": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/E7329B45-4D4D-43AA-89E8-560FD73AF17B.pdf",
+   "title": "RRB Group D (Level-1) CEN 10/2026: indicative notice is out",
+   "text": "Railway Recruitment Boards have listed a new recruitment, CEN 10/2026, with an indicative notice dated 30 December 2026. This is an early notice. The full notification comes separately.",
+   "facts": [
+    [
+     "Recruitment",
+     "CEN 10/2026, Level-1 (Group D)"
+    ],
+    [
+     "Notice type",
+     "Indicative notice"
+    ],
+    [
+     "Date on the RRB website",
+     "30 December 2026"
+    ],
+    [
+     "Full notification",
+     "Not yet on the RRB Ajmer list on 31 December 2026"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "What is an indicative notice?"
+    ],
+    [
+     "p",
+     "It is a short early notice that tells candidates a recruitment is coming. The complete rules are given in the detailed Centralised Employment Notice (CEN). Do not decide your eligibility before reading that."
+    ],
+    [
+     "h",
+     "What to check in the full notification"
+    ],
+    [
+     "ul",
+     [
+      "Number of posts in your RRB zone and category",
+      "Age limit and the date on which age is counted",
+      "Qualification for each post",
+      "Medical standard for each post",
+      "Opening and closing dates of the form, and the fee"
+     ]
+    ],
+    [
+     "h",
+     "What you can do now"
+    ],
+    [
+     "ol",
+     [
+      "Open the RRB website from the link below. In Updates, choose (10/2026) Indicative Notice.",
+      "Keep your photo, signature and certificates ready.",
+      "Check that your name and date of birth are the same in Aadhaar and in your Class 10 certificate.",
+      "Fill the form only on the official RRB application website."
+     ]
+    ],
+    [
+     "h",
+     "A word of caution"
+    ],
+    [
+     "p",
+     "Post numbers and dates are being shared on social media. We have not printed them here, because we could not open the notice file itself to confirm them. Read them in the official notice."
+    ]
+   ],
+   "sources": [
+    [
+     "RRB: Updates list (RRB Ajmer page)",
+     "https://rrb.indianrailways.gov.in/ajmer"
+    ]
+   ],
    "checked": "2026-12-31"
   },
   {
-   "id": "rpsc-ae-2024-civil-interview",
+   "id": "rrb-updates-30-31-december-2026",
+   "tab": "rrb",
+   "kind": "Notice",
+   "date": "2026-12-31",
+   "title": "RRB updates: ALP exam schedule and results, Technician results and more",
+   "text": "The RRB website has new entries dated 30 and 31 December 2026. They include an exam schedule and results for ALP (CEN 01/2026), and results and document verification for Technician (CEN 02/2026).",
+   "facts": [
+    [
+     "ALP, CEN 01/2026",
+     "Exam schedule and results, 30 December"
+    ],
+    [
+     "Technician, CEN 02/2026",
+     "Results and document verification, 30 December"
+    ],
+    [
+     "CEN 06/2026",
+     "Indicative notice, 31 December"
+    ],
+    [
+     "CEN 06/2024",
+     "Selection list, 31 December"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "All new entries"
+    ],
+    [
+     "t",
+     [
+      "Recruitment",
+      "What is new",
+      "Date"
+     ],
+     [
+      [
+       "CEN 06/2026",
+       "Indicative notice",
+       "31 December 2026"
+      ],
+      [
+       "CEN 06/2024",
+       "Selection list",
+       "31 December 2026"
+      ],
+      [
+       "CEN 01/2026 (Assistant Loco Pilot)",
+       "Exam schedule",
+       "30 December 2026"
+      ],
+      [
+       "CEN 01/2026 (Assistant Loco Pilot)",
+       "Exam results",
+       "30 December 2026"
+      ],
+      [
+       "CEN 02/2026 (Technician)",
+       "Exam results",
+       "30 December 2026"
+      ],
+      [
+       "CEN 02/2026 (Technician)",
+       "Document verification",
+       "30 December 2026"
+      ],
+      [
+       "CEN 10/2026 (Level-1)",
+       "Indicative notice",
+       "30 December 2026"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "This is the list on the RRB Ajmer page. Results and document verification lists can differ for each RRB, so open the page of the RRB you applied to."
+    ],
+    [
+     "h",
+     "If you gave the ALP or Technician exam"
+    ],
+    [
+     "ol",
+     [
+      "Open the RRB website and choose your own RRB.",
+      "Look for your CEN number under Exam Results.",
+      "Search your roll number in the PDF.",
+      "If you are called for document verification, note the date, place and list of papers in the notice."
+     ]
+    ],
+    [
+     "h",
+     "If you have an exam coming"
+    ],
+    [
+     "p",
+     "Check the Exam Schedule entry for your CEN number. The city slip and call letter come later as separate entries, so visit the page again before your exam."
+    ]
+   ],
+   "sources": [
+    [
+     "RRB: Updates list (RRB Ajmer page)",
+     "https://rrb.indianrailways.gov.in/ajmer"
+    ],
+    [
+     "RRB Secunderabad: names of the CEN recruitments",
+     "https://rrbsecunderabad.gov.in/"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rpsc-vice-principal-iti-2024-merit-list-key",
+   "tab": "state",
+   "kind": "Result",
+   "date": "2026-12-30",
+   "title": "RPSC Vice Principal ITI 2024: merit list, marks and final answer keys out",
+   "text": "RPSC has put up the main merit list, marks and final answer keys for Vice Principal / Superintendent ITI 2024. The merit list has 36 candidates. Civil Engineering is one of the subjects.",
+   "facts": [
+    [
+     "Exam",
+     "Vice Principal / Superintendent ITI Competitive Exam, 2024"
+    ],
+    [
+     "Written result",
+     "3 September 2026"
+    ],
+    [
+     "Interviews",
+     "7 to 18 December 2026"
+    ],
+    [
+     "Selection result",
+     "22 December 2026"
+    ],
+    [
+     "Merit list, marks and keys",
+     "30 December 2026"
+    ],
+    [
+     "Candidates in the main list",
+     "36"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "Cut-off marks, main list"
+    ],
+    [
+     "p",
+     "These are total marks, written exam and interview together."
+    ],
+    [
+     "t",
+     [
+      "Category",
+      "General",
+      "Women"
+     ],
+     [
+      [
+       "General (UR)",
+       "131.84",
+       "130.69"
+      ],
+      [
+       "EWS",
+       "122.03",
+       "-"
+      ],
+      [
+       "OBC",
+       "124.97",
+       "123.93"
+      ],
+      [
+       "MBC",
+       "111.80",
+       "-"
+      ],
+      [
+       "SC",
+       "116.72",
+       "88.08"
+      ],
+      [
+       "ST",
+       "120.59",
+       "96.19"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "The cut-off was 66.63 in General, 48.61 in OBC and 102.89 in EWS for posts of the widow quota. RPSC notes that no widow candidate was available there, so other women were taken against these posts."
+    ],
+    [
+     "h",
+     "Marks at the top"
+    ],
+    [
+     "p",
+     "The first rank has 161.86 marks in total: 148.86 in the written exam and 13 in the interview."
+    ],
+    [
+     "h",
+     "Final answer keys"
+    ],
+    [
+     "p",
+     "Final keys are out for these subjects:"
+    ],
+    [
+     "ul",
+     [
+      "Civil Engineering (exam held on 30 July 2025)",
+      "Mechanical Engineering",
+      "Electrical Engineering",
+      "Electronics and Communication Engineering",
+      "Computer Science Engineering",
+      "Information Technology Engineering"
+     ]
+    ],
+    [
+     "h",
+     "Use the civil key for practice"
+    ],
+    [
+     "p",
+     "The Civil Engineering key has answers to all 150 questions. If you are preparing for Rajasthan JE or AE, solve the paper first and then check it with this key. The key follows the question paper on the RPSC website, so match the question numbers with that paper."
+    ]
+   ],
+   "sources": [
+    [
+     "RPSC: main merit list (PDF)",
+     "https://rpsc.rajasthan.gov.in/Static/Result/735D922E0DBE4C84B33751F2A6F723D2.pdf"
+    ],
+    [
+     "RPSC: result and cut-off (PDF)",
+     "https://rpsc.rajasthan.gov.in/Static/Result/EFE544CF90E443DDAE361C42CA955B05.pdf"
+    ],
+    [
+     "RPSC: Civil Engineering final answer key (PDF)",
+     "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/E7329B45-4D4D-43AA-89E8-560FD73AF17B.pdf"
+    ],
+    [
+     "RPSC: all news and keys",
+     "https://rpsc.rajasthan.gov.in/news"
+    ]
+   ],
+   "checked": "2026-12-31"
+  },
+  {
+   "id": "rpsc-junior-chemist-2025-interview-letter",
    "tab": "state",
    "kind": "Interview",
-   "date": "2026-12-18",
-   "title": "RPSC Assistant Engineer (Civil) 2024: interviews from 18 January",
-   "text": "Interviews for AE Civil run from 18 January to 29 January 2027. Interview letters will be put on the RPSC website.",
-   "source": "https://rpsc.rajasthan.gov.in/Static/PressNotes/2E2BBB1F-7B70-4A25-A28C-58E5B2D10F47.pdf",
+   "date": "2026-12-30",
+   "title": "RPSC Junior Chemist 2025: interview letters out, interviews from 6 January",
+   "text": "RPSC has put up the interview letters for Junior Chemist in the Public Health Engineering Department (PHED). Interviews run from 6 to 11 January 2027.",
+   "facts": [
+    [
+     "Post",
+     "Junior Chemist, PHED"
+    ],
+    [
+     "Advertisement",
+     "No. 02/2025-26, dated 2 April 2025"
+    ],
+    [
+     "Interview letters",
+     "30 December 2026"
+    ],
+    [
+     "Interview dates",
+     "6 to 11 January 2027"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "How to get your interview letter"
+    ],
+    [
+     "ol",
+     [
+      "Open the interview letter page of RPSC from the link below.",
+      "Find Junior Chemist, PHED in the list of 30 December 2026.",
+      "Open the link, enter your details and download the letter.",
+      "Note your own date and time. The interviews are spread over several days."
+     ]
+    ],
+    [
+     "h",
+     "What to carry"
+    ],
+    [
+     "p",
+     "RPSC asks every candidate to bring:"
+    ],
+    [
+     "ul",
+     [
+      "A recent passport size colour photo",
+      "An original identity card with a recent, clear photo",
+      "All original certificates",
+      "Photocopies of all certificates"
+     ]
+    ],
+    [
+     "p",
+     "RPSC says that a candidate who does not bring these can be stopped from giving the interview."
+    ],
+    [
+     "h",
+     "Other RPSC interviews in January 2027"
+    ],
+    [
+     "t",
+     [
+      "Post",
+      "Dates"
+     ],
+     [
+      [
+       "Sub Inspector / Platoon Commander 2025, fifth phase",
+       "6 to 29 January"
+      ],
+      [
+       "Assistant Professor (Sanskrit) 2025",
+       "6 to 14 January"
+      ],
+      [
+       "Assistant Professor (History) 2025",
+       "12 to 22 January"
+      ],
+      [
+       "Assistant Engineer (Civil) 2024",
+       "18 to 29 January"
+      ]
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "RPSC: interview letters",
+     "https://rpsc.rajasthan.gov.in/viewcommon?Slice=EL&LinkType=I"
+    ],
+    [
+     "RPSC: press note with interview dates (PDF)",
+     "https://rpsc.rajasthan.gov.in/Static/PressNotes/2E2BBB1F-7B70-4A25-A28C-58E5B2D10F47.pdf"
+    ]
+   ],
    "checked": "2026-12-31"
   },
   {
-   "id": "rpsc-ras-2026-mains-list",
+   "id": "rpsc-deputy-commandant-2025-final-key-marks",
    "tab": "state",
    "kind": "Result",
-   "date": "2026-12-21",
-   "title": "RAS 2026 prelims result: list for the main exam",
-   "text": "RPSC has released the provisional list of candidates who qualified for the main exam. The prelims were held on 6 December 2026.",
-   "source": "https://rpsc.rajasthan.gov.in/Static/Result/A17B4A5C196C4398B7AF55B72032616D.pdf",
+   "date": "2026-12-30",
+   "title": "RPSC Deputy Commandant 2025: final answer key, marks and merit list out",
+   "text": "RPSC has put up the final answer key, marks and main merit list for Deputy Commandant (Home Guard) 2025. One candidate is on the main list.",
+   "facts": [
+    [
+     "Exam",
+     "Deputy Commandant (Home Guard Department), 2025"
+    ],
+    [
+     "Written exam",
+     "11 January 2026"
+    ],
+    [
+     "Written result",
+     "13 October 2026"
+    ],
+    [
+     "Interview",
+     "17 December 2026"
+    ],
+    [
+     "Selection result",
+     "22 December 2026"
+    ],
+    [
+     "Key, marks and merit list",
+     "30 December 2026"
+    ]
+   ],
+   "body": [
+    [
+     "h",
+     "Result"
+    ],
+    [
+     "p",
+     "The main list has one candidate, from the OBC category. The total is 60.33 marks: 48.33 in the written exam and 12 in the interview. No cut-off is given for SC and ST."
+    ],
+    [
+     "h",
+     "Final answer key"
+    ],
+    [
+     "p",
+     "The key is for the G.K. and G.S. paper, which has 150 questions. It follows the question paper on the RPSC website."
+    ],
+    [
+     "h",
+     "Why it can help you"
+    ],
+    [
+     "p",
+     "If you are preparing for a Rajasthan exam, this is a recent RPSC paper of G.K. and G.S.. Solve it with a timer and check your answers with the final key."
+    ]
+   ],
+   "sources": [
+    [
+     "RPSC: final answer key (PDF)",
+     "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/E656894C-28A7-4A04-91F2-57079A59B6DD.pdf"
+    ],
+    [
+     "RPSC: main merit list (PDF)",
+     "https://rpsc.rajasthan.gov.in/Static/Result/127A6AADB4B446BCB4317A9BED70C002.pdf"
+    ],
+    [
+     "RPSC: result and cut-off (PDF)",
+     "https://rpsc.rajasthan.gov.in/Static/Result/CC91EBF16A3A49339F5EE6537E5C4CA8.pdf"
+    ]
+   ],
    "checked": "2026-12-31"
   }
  ]
