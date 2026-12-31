@@ -12,7 +12,11 @@ button{font-family:inherit;cursor:pointer;color:inherit}button:focus-visible{out
 math{font-family:"CS Math","STIX Two Math",math;font-size:1.1em}math .b{font-weight:700}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-
+#lg{display:none}body[data-l]>:not(#lg){display:none!important}body[data-l] #lg{display:grid;place-items:start center;min-height:100dvh;padding:28px 18px 40px}
+.lb{width:min(420px,100%);display:grid;gap:10px;text-align:center}.lb img{margin:auto;border-radius:18px}.lb h2{margin-top:2px}.lb p{color:var(--mut)}.lb form{display:grid;gap:12px;text-align:left;margin-top:4px}.lb label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.lb input,.fi{font:inherit;font-size:17px;min-height:48px;width:100%;box-sizing:border-box;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:6px 12px}.lb form .tool,.gg{min-height:50px;font-size:17px;border-radius:10px}.gg{border:1.5px solid var(--ind);background:var(--bg);color:var(--ink);font-weight:700;margin-top:6px}
+.or{color:var(--mut);font-size:14.5px;display:flex;gap:10px;align-items:center}.or::before,.or::after{content:"";flex:1;border-top:1px solid var(--line)}.lb .le{color:var(--bad);font-weight:600;font-size:15px}.lb .le:empty{display:none}.lb .le.g{color:var(--ok)}.lk{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px}.lk button{min-height:44px;border:0;background:none;color:var(--ink);text-decoration:underline;font-weight:600;font-size:15px}.lb .pv{font-size:14px}
+.lb h1{font-family:"Barlow Condensed",Barlow,Mukta,sans-serif;font-weight:800;font-size:40px;line-height:1.06}.lb h2{font-size:26px}.lb .gg{border:1.5px solid var(--ink)}.lb .tool.main{background:var(--y);border-color:var(--y);color:var(--k)}body[data-l]{padding-bottom:0;background:var(--bg)}
 header{background:var(--y);color:var(--k)}
 .br{display:flex;align-items:center;gap:12px;margin-bottom:14px}
 .br img{width:60px;height:60px;border-radius:50%;border:3px solid #fff;flex:none}
@@ -109,17 +113,18 @@ body.run>#bar{grid-row:1}body.run>main.band{grid-column:2/4}body.run>#omr{top:80
 <main class="band"><div class="wrap qs" id="qs"></div></main>
 <footer class="band" id="ft"><div class="wrap"><p><b>Follow Civil Strikers on Telegram: <a style="color:inherit" href="https://t.me/CivilStrikers">t.me/CivilStrikers</a></b></p><p>These are questions from past exams of Rajasthan. The exam names are given with each question. A ⚠ tag marks a question where sources differ or the key is doubtful. Facts such as districts and areas can change, so check the newest data.</p><p>Your answers are saved only in this browser.</p></div></footer>
 <script src="../print.js?v=9aae9a78"></script>
+<script src="../save.js?v=2bc502b3"></script>
 <script>
 const IX={"geography": [["संभाग एवं जिले", 19], ["स्थिति एवं विस्तार", 80], ["भौतिक प्रदेश", 166], ["पर्वत शिखर, दर्रे एवं पठार", 94], ["जलवायु", 125], ["मृदा", 102], ["नदियाँ (अपवाह तंत्र)", 165], ["झीलें", 75], ["बाँध", 39], ["जल संरक्षण", 32], ["सिंचाई परियोजनाएँ", 131], ["वन एवं वनस्पति", 127], ["वन्यजीव अभयारण्य", 135], ["कृषि (खाद्यान्न, वाणिज्य फसलें)", 153], ["पशुधन : डेयरी, मत्स्य", 102], ["खान एवं खनिज", 207], ["उद्योग", 188], ["आर्थिक संगठन", 41], ["सहकारिता", 21], ["जनसंख्या", 124], ["शिक्षा/साक्षरता", 78], ["निर्धनता-बेरोजगारी", 14], ["सूखा-अकाल-बंजर भूमि", 55], ["ऊर्जा संसाधन", 95], ["परिवहन : सड़क, वायु, रेल", 81], ["पर्यटन", 30], ["जन कल्याण योजनाएँ (फ्लैगशिप योजनाएँ सहित)", 70], ["प्रमुख सरकारी नीतियाँ", 19], ["PYQ 2025-26", 592]], "history": [["राजस्थान के पुरातात्त्विक स्थल", 164], ["पुरातात्त्विक स्रोत", 54], ["जनपद एवं प्राचीन नाम", 34], ["मध्यकालीन इतिहास (राजवंश)", 485], ["मध्यकालीन प्रशासनिक एवं राजस्व व्यवस्था", 31], ["राज्य में ब्रिटिश आधिपत्य", 31], ["1857 की क्रांति", 65], ["राजनीतिक चेतना (समाचार-पत्र, संस्थाएँ)", 94], ["स्वतन्त्रता सेनानी", 83], ["प्रजामण्डल आन्दोलन", 77], ["किसान आन्दोलन", 66], ["जनजाति आन्दोलन", 43], ["राजनीतिक एकीकरण", 90]], "art-culture": [["दुर्ग", 100], ["मंदिर", 137], ["मस्जिद", 22], ["महल", 32], ["छतरियाँ", 25], ["हवेलियाँ", 17], ["बावड़ियाँ", 20], ["चित्रकला", 123], ["हस्तशिल्प", 92], ["लोक संगीत/लोक गीत", 36], ["लोक वाद्य एवं संगीत जीवी जातियाँ", 75], ["लोक नृत्य", 95], ["लोक नाट्य", 50], ["लोक संत एवं सम्प्रदाय", 146], ["लोक देवता", 80], ["लोक देवियाँ", 35], ["मेले, महोत्सव एवं पशुमेले", 84], ["त्योहार", 71], ["वेशभूषा (परिधान)", 25], ["आभूषण", 56], ["अनुसूचित जाति एवं जनजाति", 62], ["सांस्कृतिक रीति-रिवाज एवं सामाजिक कुरीतियाँ", 55], ["लोकजीवन", 29], ["राजस्थानी भाषा एवं बोलियाँ", 73], ["साहित्य का विकास", 239], ["जिले (पर्यटक स्थल, प्रसिद्ध नगर)", 111], ["संग्रहालय/संस्थान", 52], ["महान व्यक्तित्व", 82], ["राजस्थान : प्रतीक चिह्न", 20], ["Exam Trend 2026", 114]], "polity": [["राज्यपाल", 100], ["मुख्यमंत्री एवं मंत्रिपरिषद", 75], ["विधानसभा-विधान परिषद", 109], ["उच्च न्यायालय", 28], ["सचिवालय व मुख्य सचिव", 26], ["जिला स्तरीय प्रशासन", 15], ["स्थानीय प्रशासन (पंचायती राज)", 73], ["नगरीय प्रशासन", 24], ["राज्य मानवाधिकार आयोग", 31], ["राजस्थान लोक सेवा आयोग", 30], ["आयोग एवं अधिनियम", 62], ["लोकायुक्त", 23], ["राजस्थान सामान्य ज्ञान : अनुसंधान केन्द्र", 38], ["Exam Trend 2026", 115]]},NM={"geography": "Geography and Economy", "history": "History", "art-culture": "Art and Culture", "polity": "Polity"},V='1798697156';
 {
 const $=i=>document.getElementById(i),AB='ABCDE',E5='अनुत्तरित प्रश्न (Question not attempted)',PG=20,KS=Object.keys(IX),K='cs-raj-1',esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
 /* a: practice answers by question id, r: answers seen, t: tests by id, v: saved questions, id -> subject.
    Tests with five:1 follow the RSSB rule: E (stored as 4) costs nothing, a question with no option marked loses 1/3, extra time x to fill the blanks */
-let S={m:'p',s:KS[0],c:{},tb:'',a:{},r:{},t:{},v:{},study:false};
+let S={m:'p',s:KS[0],c:{},tb:'',a:{},r:{},t:{},study:false};
 try{const o=JSON.parse(localStorage.getItem(K)||'null');if(o)S={...S,...o}}catch{}
 {const m=/^#(tests-)?([a-z-]+?)(?:-(\d+))?$/.exec(location.hash);if(location.hash==='#saved'){S.m='v';if(!IX[S.s])S.s=KS[0]}else if(location.hash==='#tests'){S.m='t';S.s='mix';S.tb=''}else if(m&&(IX[m[2]]||m[2]==='mix')){S.m=m[1]||m[2]==='mix'?'t':'p';S.s=m[2];S.tb='';if(m[3]&&IX[m[2]]?.[m[3]])S.c[m[2]]=+m[3]}if(m)history.replaceState(null,'',location.pathname)}
 if(!IX[S.s]&&!(S.m==='t'&&S.s==='mix'))S.s=KS[0];
-const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch{}};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify({...S,v:undefined}))}catch{}};
 const D={},Q={},W={};let TS=null,cur=null,run=false,rev=false,filt='',pg=0,last=0,tick=0,turn=0,armed=null;
 const j=f=>W[f]||=fetch('data/'+f+'.json?v='+V).then(r=>{if(!r.ok)throw r.status;return r.json()}).catch(e=>{delete W[f];throw e});
 const get=k=>D[k]?0:j(k).then(d=>{D[k]=d.map((c,i)=>({t:c.t,q:c.q.map(x=>Q[x[0]]={id:x[0],q:x[1],o:x[2],a:x[3],g:x[4],f:x[5],n:x[6],e:x[7],p:x[8]?.flatMap(y=>y[0]==='+'?[y]:y[0]==='*'?[y.slice(1)]:c.f[y]||[]),k,c:i})}))});
@@ -127,7 +132,8 @@ const ci=()=>Math.min(S.c[S.s]||0,IX[S.s].length-1),set=()=>S.m==='v'?vl:D[S.s]?
 const mark=(q,a)=>a==null?'':a===4?'e':a===q.a?'r':'w',pc=(r,w)=>r+w?Math.round(r*100/(r+w)):0;
 const count=(l,f)=>{const c={n:l.length,r:0,w:0,e:0};l.forEach(q=>{const m=mark(q,f(q));if(m)c[m]++});c.b=c.n-c.r-c.w-c.e;return c};
 const hms=s=>{s=Math.max(0,Math.ceil(s));const f=x=>String(x).padStart(2,'0');return Math.floor(s/3600)+':'+f(Math.floor(s/60)%60)+':'+f(s%60)};
-/* saved questions: vl is the list on screen, so a question can be put back after it is removed. VA, VR: answers of this visit only */
+/* saved questions come from the account (save.js), S.v: id -> subject. vl is the list on screen, so a question can be put back after it is removed. VA, VR: answers of this visit only */
+S.v=csSave.list('raj');const LM='Log in to save questions. They stay with your account, on any phone.';
 let vl=[],VA={},VR={};const PA=()=>S.m==='v'?VA:S.a,PR=()=>S.m==='v'?VR:S.r,study=()=>S.study&&S.m!=='v';
 const svb=id=>`<button class="tool svb" data-v="${id}" aria-pressed="${!!S.v[id]}">${S.v[id]?'★ Saved':'☆ Save question'}</button>`;
 const sall=l=>{const n=l.filter(q=>!S.v[q.id]).length;return l.length?`<button class="tool svw" data-vw="w" ${n?'':'disabled'}>${n?`☆ Save all ${l.length} wrong questions`:`★ All ${l.length} wrong questions are saved`}</button>`:''};
@@ -136,7 +142,7 @@ const tl=()=>{if(S.s==='mix')return TS.mix.map((q,i)=>({id:'mix|'+i,t:'Rajasthan
 const xt=n=>Math.max(1,Math.min(10,Math.round(n/10))),used=(t,n)=>n*60-t.left+(t.five?xt(n)*60-t.x:0);
 const T=()=>S.t[cur.id],tq=()=>cur.q.map(i=>Q[i]).filter(Boolean);
 
-function modes(){$('modes').innerHTML=[['p','Practice','Chapter-wise'],['t','Tests','5 options, −1/3'],['v','Saved questions',Object.keys(S.v).length]].map(m=>`<button role="tab" data-m="${m[0]}" aria-selected="${S.m===m[0]}">${m[1]}<span>${m[2]}</span></button>`).join('');
+function modes(){$('modes').innerHTML=[['p','Practice','Chapter-wise'],['t','Tests','5 options, −1/3'],['v','Saved questions',csSave.in()?Object.keys(S.v).length:'Log in']].map(m=>`<button role="tab" data-m="${m[0]}" aria-selected="${S.m===m[0]}">${m[1]}<span>${m[2]}</span></button>`).join('');
  subs()}
 function subs(){const n={};for(const i in S.v)n[S.v[i]]=(n[S.v[i]]||0)+1;$('subs').innerHTML=[...KS.map(k=>[k,NM[k]]),...(S.m==='t'?[['mix','Mixed tests']]:[])].map(k=>`<button data-s="${k[0]}" aria-pressed="${S.s===k[0]}">${k[1]}${S.m==='v'?` (${n[k[0]]||0})`:''}</button>`).join('')}
 function tabs(){const done={};if(S.m==='p')for(const i in S.a){const q=Q[i];if(q&&q.k===S.s)done[q.c]=(done[q.c]||0)+1}
@@ -156,7 +162,7 @@ const A=()=>rev?q=>T().a[q.id]:q=>PA()[q.id];
 const view=()=>{const f=A();return(rev?tq():set()).map((q,i)=>[q,i]).filter(([q])=>{const m=mark(q,f(q));return filt==='w'?m==='w':filt==='l'?!m:filt==='r'||filt==='e'?m===filt:true})};
 function list(){const f=A(),l=view(),n=Math.ceil(l.length/PG);pg=Math.max(0,Math.min(pg,n-1));
  const nav=n>1?`<div class="pg"><button class="tool" data-g="-1" ${pg?'':'disabled'}>Previous</button><span>Page ${pg+1} of ${n}</span><button class="tool" data-g="1" ${pg<n-1?'':'disabled'}>Next</button></div>`:'';
- $('qs').innerHTML=(rev?result():'')+(l.slice(pg*PG,pg*PG+PG).map(([q,i])=>{const a=f(q);return card(q,i,a,rev||a!=null||!!PR()[q.id]||study())}).join('')||`<p class="empty">${S.m==='v'&&!vl.length?`No saved question in ${NM[S.s]} yet. Finish a test or open Practice, then tap “Save question” under any question.`:'No question in this filter.'}</p>`)+nav}
+ $('qs').innerHTML=(rev?result():'')+(l.slice(pg*PG,pg*PG+PG).map(([q,i])=>{const a=f(q);return card(q,i,a,rev||a!=null||!!PR()[q.id]||study())}).join('')||(S.m==='v'&&!csSave.in()?'<div class="st"><h2>Log in to see your saved questions</h2><p>Your saved questions stay with your account, on any phone.</p><button class="go" data-lgn="1">Log in</button></div>':`<p class="empty">${S.m==='v'&&!vl.length?`No saved question in ${NM[S.s]} yet. Finish a test or open Practice, then tap “Save question” under any question.`:'No question in this filter.'}</p>`))+nav}
 const tools=x=>{$('tools').innerHTML=[['w','Only wrong'],['l',rev?'Only blank':'Only left'],['r','Only right'],...(rev&&T().five?[['e','Only E']]:[])].map(t=>`<button class="tool" data-f="${t[0]}" aria-pressed="${filt===t[0]}">${t[1]}</button>`).join('')+x};
 const meter=c=>`<i style="width:${c.r*100/c.n}%;background:var(--ok)"></i><i style="width:${c.w*100/c.n}%;background:var(--bad)"></i>`;
 const grid=(l,f)=>{$('grid').innerHTML=l.map((q,i)=>`<button class="bub ${f(q,i)}" data-b="${q.id}" aria-label="Question ${i+1}">${i+1}</button>`).join('')};
@@ -164,7 +170,7 @@ function side(){const l=set(),c=count(l,q=>S.a[q.id]);$('cht').textContent=IX[S.
  grid(l,q=>({r:'ok',w:'bad'}[mark(q,S.a[q.id])]||(S.r[q.id]||S.study?'rv':''))+((S.a[q.id]!=null||S.r[q.id]||S.study)&&q.f?' f':''));
  tools(`<button class="tool" id="study" aria-pressed="${S.study}">Study mode: show all answers</button><button class="tool" data-arm="sub">Start this chapter again</button>`);$('leg').textContent='Green is right, red is wrong, dashed means the answer was seen. A yellow ring is a doubtful question.'}
 function sideV(){const c=count(vl,q=>VA[q.id]);$('cht').textContent='Saved: '+NM[S.s];$('chs').textContent=`${vl.length} question${vl.length===1?'':'s'}, right ${c.r}, wrong ${c.w}`;$('meter').innerHTML=vl.length?meter(c):'';
- grid(vl,q=>({r:'ok',w:'bad'}[mark(q,VA[q.id])]||(VR[q.id]?'rv':'')));tools('<button class="tool" id="vre">Try all again</button><button class="tool" data-arm="sv">Remove all saved here</button>');$('leg').textContent='Saved only in this browser. Answers here do not change your practice marks.'}
+ grid(vl,q=>({r:'ok',w:'bad'}[mark(q,VA[q.id])]||(VR[q.id]?'rv':'')));tools('<button class="tool" id="vre">Try all again</button><button class="tool" data-arm="sv">Remove all saved here</button>');$('leg').textContent='Saved in your account. Answers here do not change your practice marks.'}
 function tests(){const l=tl();$('qs').innerHTML=`<h2>${esc(S.s==='mix'?'Mixed tests: all subjects':S.tb||NM[S.s]+': full tests')}</h2><details class="rul"><summary>Marks and the 5th option (E)</summary><ul><li>Right answer: +1. Wrong answer: −1/3.</li><li>Do not want to answer? Choose <b>E, <span lang="hi">अनुत्तरित प्रश्न</span></b>. It costs nothing.</li><li>No option chosen, not even E: −1/3.</li><li>More than 10% of the questions with no option chosen: disqualified in the real exam. Here you get a warning and still see your marks.</li><li>After the main time you get extra time to fill the blanks: 10 minutes in a test of 100 questions, less in a short test.</li></ul><p>These rules are printed on RSSB papers, such as CET of December 2026. Check the notification of your own exam too.</p></details><div class="tls">${l.map((x,i)=>{const t=S.t[x.id],n=x.q.length;return`<div class="tcd"><div><h3>${esc(x.t)}</h3><p>${n} questions, ${n} + ${xt(n)} minutes</p>${t?`<p class="sc">${t.done?`Last marks: ${t.sc.toFixed(2)} of ${t.n}`:hms(t.left)+' left'}</p>`:''}</div><button class="tool" data-open="${i}">${!t?'Start test':t.done?'See result':'Resume test'}</button></div>`}).join('')}</div>`}
 function result(){const t=T(),l=tq(),c=count(l,q=>t.a[q.id]),by=new Map();l.forEach(q=>{const k=cur.id.startsWith('mix')?NM[q.k]:IX[q.k][q.c][0];by.has(k)||by.set(k,[]);by.get(k).push(q)});
  return`<div class="st"><button class="tool" data-back="1">All tests</button><h2 style="margin-top:12px">${esc(cur.t)}: ${t.sc.toFixed(2)} of ${l.length} marks</h2><div class="facts"><div><b>${c.r}</b>right, +${c.r}</div><div><b>${c.w}</b>wrong, −${(c.w/3).toFixed(2)}</div>${t.five?`<div><b>${c.e}</b>not attempted (E), 0</div><div><b>${c.b}</b>blank, −${(c.b/3).toFixed(2)}</div>`:`<div><b>${c.b}</b>left blank</div>`}<div><b>${pc(c.r,c.w)}%</b>accuracy</div><div><b>${hms(used(t,l.length))}</b>time used</div></div>${t.five&&c.b*10>l.length?`<p class="dq"><b>${c.b} of ${l.length} questions have no option marked.</b> More than 10% blank means disqualification in the RSSB exam. Choose E for a question you leave.</p>`:''}${sall(l.filter(q=>mark(q,t.a[q.id])==='w'))}<div class="sj">${[...by].map(([k,m])=>{const x=count(m,q=>t.a[q.id]);return`<div><span lang="hi">${esc(k)}</span><b>${x.r} / ${m.length}</b><span class="meter">${meter(x)}</span></div>`}).join('')}</div>${csPdfBar({r:c.r,w:c.w,e:c.e,l:c.b})}</div>`}
@@ -200,11 +206,12 @@ $('tools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.data
  else if(b.id==='vre'){VA={};VR={};filt='';pg=0;sideV();list()}
  else if(b.id==='study'){S.study=!S.study;save();side();list()}
  else if(armed!==b){const t=b.textContent;armed=b;b.textContent='Sure? Tap again to clear';setTimeout(()=>{if(armed===b){armed=null;b.textContent=t}},3000)}
- else{armed=null;if(b.dataset.arm==='test'){delete S.t[cur.id];rev=false;filt='';pg=0;go()}else if(b.dataset.arm==='sv'){vl.forEach(q=>delete S.v[q.id]);fresh()}else{set().forEach(q=>{delete S.a[q.id];delete S.r[q.id]});fresh()}}};
+ else{armed=null;if(b.dataset.arm==='test'){delete S.t[cur.id];rev=false;filt='';pg=0;go()}else if(b.dataset.arm==='sv'){csSave.set('raj',Object.fromEntries(vl.map(q=>[q.id,null])));S.v=csSave.list('raj');fresh()}else{set().forEach(q=>{delete S.a[q.id];delete S.r[q.id]});fresh()}}};
 $('qs').onclick=async e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;if(d.pdf!=null)return pdf(d.pdf);
  if(d.fin)return finish();if(d.nob){chk=false;return exam()}if(d.nb){const l=tq(),c=T().c||0,n=l.length;chk=false;for(let i=1;i<=n;i++){const k=(c+i)%n;if(T().a[l[k].id]==null){T().c=k;break}}save();exam();return scrollTo(0,0)}
- if(d.vw){(d.vw==='w'?tq().filter(q=>mark(q,T().a[q.id])==='w'):[]).forEach(q=>S.v[q.id]=q.k);save();modes();const y=scrollY;list();return scrollTo(0,y)}
- if(d.v){S.v[d.v]?delete S.v[d.v]:S.v[d.v]=Q[d.v].k;save();modes();if(S.m==='v')subs();b.outerHTML=svb(d.v);return}
+ if(d.lgn)return csSave.need('Log in to see your saved questions. They stay with your account, on any phone.',()=>csSave.on(),b);
+ if(d.vw)return csSave.need(LM,()=>{csSave.set('raj',Object.fromEntries(tq().filter(q=>mark(q,T().a[q.id])==='w').map(q=>[q.id,q.k])));S.v=csSave.list('raj');modes();const y=scrollY;list();scrollTo(0,y)},b);
+ if(d.v){const was=csSave.in();return csSave.need(LM,()=>{const v=csSave.list('raj');csSave.set('raj',{[d.v]:was&&v[d.v]?null:Q[d.v].k});S.v=csSave.list('raj');modes();const x=document.querySelector(`.svb[data-v="${d.v}"]`);if(x)x.outerHTML=svb(d.v)},b)}
  if(b.id==='retry')return all();if(d.back)return fresh(),scrollTo(0,0);
  if(d.open!=null){cur=tl()[d.open];if(T()?.done){rev=true;filt='';pg=0;all();return scrollTo(0,0)}const c=cur;try{await Promise.all((c.id.startsWith('mix')?KS:[S.s]).map(get))}catch{return void(b.textContent='No internet. Tap again')}if(cur===c)go();return}
  if(d.g){pg+=+d.g;list();$('qs').scrollIntoView({block:'start'});return}
@@ -214,6 +221,8 @@ $('qs').onclick=async e=>{const b=e.target.closest('button');if(!b||b.disabled)r
 $('pause').onclick=()=>{stop();save();cur=null;all();scrollTo(0,0)};
 $('submit').onclick=()=>{chk=true;exam();scrollTo(0,0)};
 $('tgl').onclick=()=>{const o=$('omr').classList.toggle('open');$('tgl').setAttribute('aria-expanded',o);$('tgl').textContent=o?'Hide question list':'Question list and answers'};
-addEventListener('pagehide',save);all();
+addEventListener('pagehide',save);
+csSave.on=()=>{S.v=csSave.list('raj');if(run)return;const y=scrollY;if(S.m==='t'&&!rev)modes();else all().then(()=>scrollTo(0,y))};
+all();
 }
 </script></body></html>
