@@ -1,5 +1,5 @@
 {
- "checked": "1 January 2027, 2:00 PM",
+ "checked": "1 January 2027, 10:10 PM",
  "items": [
   {
    "id": "rrb-ntpc-graduate-cen-06-2026-cbt-2-april-2027",
@@ -4427,6 +4427,678 @@
     [
      "UPSC: exam notice and rules (PDF)",
      "https://www.upsc.gov.in/uploads/2026/09/Notif-CISF-AC-EXE-LDCE-2027-Engl-251126.pdf"
+    ]
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "ssc-steno-c-d-2026-skill-test-date",
+   "tab": "ssc",
+   "kind": "Exam date",
+   "date": "2027-01-01",
+   "title": "SSC Steno C and D 2026: skill test on 28 and 29 January",
+   "text": "SSC has fixed 28 and 29 January 2027 for the Stenographer Grade C and D skill test. Dictation is 100 words a minute for Grade C and 80 for Grade D.",
+   "img": {
+    "f": "ssc-steno-2026-skill-test.jpg",
+    "alt": "SSC Stenographer Grade C and D 2026 skill test on 28 and 29 January 2027"
+   },
+   "facts": [
+    [
+     "Exam",
+     "Stenographer Grade C and D, 2026"
+    ],
+    [
+     "Skill test",
+     "28 and 29 January 2027"
+    ],
+    [
+     "On the Grade C list",
+     "5,744 candidates"
+    ],
+    [
+     "On the Grade D list",
+     "18,666 candidates"
+    ],
+    [
+     "Posts (revised tentative)",
+     "Grade C 146, Grade D 1,129"
+    ],
+    [
+     "Notice date",
+     "1 January 2027"
+    ]
+   ],
+   "body": [
+    [
+     "p",
+     "You have four weeks of shorthand practice left. The skill test gives you no marks for the merit list, but if you do not qualify in it, a high score in the computer exam is of no use."
+    ],
+    [
+     "h",
+     "Speed and typing time"
+    ],
+    [
+     "t",
+     [
+      "Post",
+      "Dictation",
+      "English typing time",
+      "Hindi typing time"
+     ],
+     [
+      [
+       "Grade C",
+       "10 minutes at 100 words a minute",
+       "40 minutes",
+       "55 minutes"
+      ],
+      [
+       "Grade D",
+       "10 minutes at 80 words a minute",
+       "50 minutes",
+       "65 minutes"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "So the Grade C passage is about 1,000 words and the Grade D passage about 800. For Grade C in English you must type around 25 words a minute without a break, and for Grade D around 16. Keep a few minutes at the end for checking."
+    ],
+    [
+     "p",
+     "The matter is typed on a computer. Candidates who are eligible for a scribe get more time: 55 and 75 minutes for Grade C, and 70 and 90 minutes for Grade D, in English and Hindi."
+    ],
+    [
+     "h",
+     "How many are competing"
+    ],
+    [
+     "t",
+     [
+      "Category",
+      "Grade C cut-off",
+      "Grade D cut-off"
+     ],
+     [
+      [
+       "UR",
+       "153.36",
+       "141.95"
+      ],
+      [
+       "OBC",
+       "153.36",
+       "139.83"
+      ],
+      [
+       "EWS",
+       "153.36",
+       "133.68"
+      ],
+      [
+       "SC",
+       "144.49",
+       "126.18"
+      ],
+      [
+       "ST",
+       "140.86",
+       "105.25"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "These are the normalised marks of the computer exam held from 9 to 12 September 2026. Going by the tentative posts, there are about 39 candidates for each Grade C post and about 17 for each Grade D post."
+    ],
+    [
+     "h",
+     "What decides your selection"
+    ],
+    [
+     "ul",
+     [
+      "SSC fixes separate qualifying standards in the skill test for each category and post.",
+      "Among those who qualify, the merit list is made from the computer exam marks.",
+      "The medium you chose in the form, Hindi or English, is the medium of your dictation.",
+      "If you give the test in Hindi you will have to learn English stenography after joining, and the other way round."
+     ]
+    ],
+    [
+     "h",
+     "Posts by category"
+    ],
+    [
+     "t",
+     [
+      "Post",
+      "UR",
+      "OBC",
+      "SC",
+      "ST",
+      "EWS",
+      "Total"
+     ],
+     [
+      [
+       "Grade C (Level 6)",
+       "88",
+       "24",
+       "20",
+       "3",
+       "11",
+       "146"
+      ],
+      [
+       "Grade D (Level 4)",
+       "532",
+       "253",
+       "143",
+       "83",
+       "118",
+       "1,129"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "The test will be held at the regional offices of SSC or other centres chosen by them. Your regional office will send the detailed instructions, so check its website as well as ssc.gov.in for the admission certificate."
+    ]
+   ],
+   "sources": [
+    [
+     "SSC: skill test date notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_steno2026_01012027.pdf"
+    ],
+    [
+     "SSC: computer exam result and cut-off (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf"
+    ],
+    [
+     "SSC: full exam notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf"
+    ],
+    [
+     "SSC: revised tentative vacancies (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/TentativeVacancy/Revised%20Tentative%20Vacancies%20Steno%202026.pdf"
+    ]
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "ssc-hindi-translator-2026-paper-2-new-date",
+   "tab": "ssc",
+   "kind": "Exam date",
+   "date": "2027-01-01",
+   "title": "SSC Hindi Translator 2026: Paper-II moved to 24 January",
+   "text": "SSC has changed the Paper-II date of the Combined Hindi Translators Examination 2026. It will now be held on Sunday, 24 January 2027, and not on 20 January.",
+   "img": {
+    "f": "ssc-cht-2026-paper-2.jpg",
+    "alt": "SSC Combined Hindi Translators Examination 2026 Paper-II moved to 24 January 2027"
+   },
+   "facts": [
+    [
+     "Exam",
+     "Combined Hindi Translators Examination, 2026"
+    ],
+    [
+     "New Paper-II date",
+     "24 January 2027"
+    ],
+    [
+     "Earlier date",
+     "20 January 2027"
+    ],
+    [
+     "Paper",
+     "Descriptive, 200 marks, 2 hours"
+    ],
+    [
+     "Candidates called",
+     "2,488"
+    ],
+    [
+     "Posts",
+     "532"
+    ],
+    [
+     "Notice date",
+     "1 January 2027"
+    ]
+   ],
+   "body": [
+    [
+     "p",
+     "If you have already booked tickets for 20 January, change them. The corrigendum of 1 January replaces the date that SSC had given only three days earlier, on 29 December. You get four extra days, and the paper now falls on a Sunday."
+    ],
+    [
+     "h",
+     "What you will write in two hours"
+    ],
+    [
+     "ul",
+     [
+      "One passage to translate from Hindi to English.",
+      "One passage to translate from English to Hindi.",
+      "One essay in Hindi.",
+      "One essay in English."
+     ]
+    ],
+    [
+     "p",
+     "That is four pieces of writing in 120 minutes, or about half an hour each. Practise by hand with a clock."
+    ],
+    [
+     "h",
+     "Why Paper-II matters more"
+    ],
+    [
+     "p",
+     "For the final merit, SSC takes only half of your Paper-I score and the full Paper-II score. Paper-II is therefore worth twice as much. In case of equal marks also, the candidate with more marks in Paper-II is placed higher."
+    ],
+    [
+     "h",
+     "Paper-I cut-off"
+    ],
+    [
+     "t",
+     [
+      "Category",
+      "Cut-off",
+      "Candidates called"
+     ],
+     [
+      [
+       "UR",
+       "129.06",
+       "612"
+      ],
+      [
+       "OBC",
+       "123.20",
+       "817"
+      ],
+      [
+       "EWS",
+       "116.62",
+       "388"
+      ],
+      [
+       "SC",
+       "105.76",
+       "438"
+      ],
+      [
+       "ST",
+       "95.51",
+       "149"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "In all, 6,021 candidates gave Paper-I and 2,488 were called for Paper-II, including 84 persons with disabilities. That is close to five candidates for each post."
+    ],
+    [
+     "h",
+     "532 posts"
+    ],
+    [
+     "t",
+     [
+      "UR",
+      "OBC",
+      "SC",
+      "EWS",
+      "ST",
+      "Total"
+     ],
+     [
+      [
+       "228",
+       "137",
+       "82",
+       "47",
+       "38",
+       "532"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "The posts are Junior Translation Officer and Junior Hindi Translator in pay level 6, and Senior Hindi Translator and similar posts in level 7."
+    ],
+    [
+     "h",
+     "Two small things"
+    ],
+    [
+     "ul",
+     [
+      "Your Paper-I marks, final answer key and response sheet can be seen on ssc.gov.in with your login till 27 January 2027, 11 PM. Save them now.",
+      "Write your roll number only in the places given on the answer book. Writing your name, mobile number or address inside it is treated as unfair means."
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "SSC: corrigendum with the new date (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/corrigendum_CHT2026_01012027.pdf"
+    ],
+    [
+     "SSC: Paper-I result and cut-off (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_17122026.pdf"
+    ],
+    [
+     "SSC: full exam notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cht_2026.pdf"
+    ],
+    [
+     "SSC: final vacancies (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final_Vacancies_08092026.pdf"
+    ]
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "upsc-geo-scientist-2027-prelims-admit-card",
+   "tab": "upsc",
+   "kind": "Admit card",
+   "date": "2027-01-01",
+   "title": "UPSC Geo-Scientist Prelims 2027: e-Admit Card out, exam on 10 January",
+   "text": "Download your e-Admit Card for the Combined Geo-Scientist Preliminary Examination 2027 from upsconline.nic.in. Both papers are on Sunday, 10 January 2027.",
+   "img": {
+    "f": "upsc-geo-scientist-2027-admit-card.jpg",
+    "alt": "UPSC Combined Geo-Scientist Prelims 2027 e-Admit Card out, exam on 10 January 2027"
+   },
+   "facts": [
+    [
+     "Exam",
+     "Combined Geo-Scientist (Preliminary) 2027"
+    ],
+    [
+     "Exam date",
+     "Sunday, 10 January 2027"
+    ],
+    [
+     "Paper I",
+     "9:30 to 11:30 AM"
+    ],
+    [
+     "Paper II",
+     "2 to 4 PM"
+    ],
+    [
+     "Posts (tentative)",
+     "127"
+    ],
+    [
+     "Main exam",
+     "19 and 20 June 2027"
+    ]
+   ],
+   "body": [
+    [
+     "p",
+     "UPSC has put the e-Admit Cards online nine days before the exam. Nothing will come by post. Download yours today, because a wrong name or photo is easier to fix now than on the last day."
+    ],
+    [
+     "h",
+     "Be inside by 9 AM and 1:30 PM"
+    ],
+    [
+     "p",
+     "The gate closes 30 minutes before each paper. There will also be face authentication and frisking, so reach well before these times."
+    ],
+    [
+     "h",
+     "What to carry"
+    ],
+    [
+     "ul",
+     [
+      "Printout of the e-Admit Card. Keep it safe till the final result.",
+      "The same photo identity card whose number is printed on the admit card, for both sessions.",
+      "Black ball point pen. The OMR sheet and attendance list must be filled with this only.",
+      "Two identical photos, if the photo on your admit card is missing or not clear."
+     ]
+    ],
+    [
+     "p",
+     "A simple wrist watch is allowed. Phones, smart watches, AI glasses, books and bags are not, and UPSC will not keep them for you. Calculators are also not allowed. Having a phone with you, even switched off, can lead to action."
+    ],
+    [
+     "h",
+     "Marks and negative marking"
+    ],
+    [
+     "t",
+     [
+      "Paper",
+      "Subject",
+      "Marks",
+      "Time"
+     ],
+     [
+      [
+       "I",
+       "General Studies, same for all",
+       "100",
+       "2 hours"
+      ],
+      [
+       "II",
+       "Geology or Hydrogeology, Geophysics, or Chemistry",
+       "300",
+       "2 hours"
+      ],
+      [
+       "Total",
+       "",
+       "400",
+       "4 hours"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Each wrong answer costs one-third of the marks of that question. Your subject paper has three times the weight of General Studies. The prelims marks also count in the final merit, so do more than just clear the cut-off."
+    ],
+    [
+     "h",
+     "Posts this year"
+    ],
+    [
+     "t",
+     [
+      "Post",
+      "Geological Survey of India",
+      "Central Ground Water Board"
+     ],
+     [
+      [
+       "Geologist / Scientist B (Hydrogeology)",
+       "29",
+       "5"
+      ],
+      [
+       "Chemist / Scientist B (Chemical)",
+       "7",
+       "1"
+      ],
+      [
+       "Geophysicist / Scientist B (Geophysics)",
+       "0",
+       "1"
+      ],
+      [
+       "Assistant Geologist / Assistant Hydrogeologist",
+       "34",
+       "7"
+      ],
+      [
+       "Assistant Geophysicist",
+       "35",
+       "1"
+      ],
+      [
+       "Assistant Chemist",
+       "6",
+       "1"
+      ],
+      [
+       "Total",
+       "111",
+       "16"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "UPSC calls about six to seven times the number of posts for the main exam. With 127 posts, that is roughly 760 to 890 candidates. The main exam has three written papers of 200 marks each, and then there is an interview of 200 marks. Everything together is 1,200 marks."
+    ],
+    [
+     "h",
+     "Mistake in the admit card or in a question?"
+    ],
+    [
+     "p",
+     "For an error in the admit card, write at once to usgeol-upsc@nic.in. If you think a question in the paper was wrong, you can raise it only on the QPRep portal at upsconline.nic.in, from 13 January to 6 PM on 17 January 2027."
+    ]
+   ],
+   "sources": [
+    [
+     "UPSC: e-Admit Card notice (PDF)",
+     "https://www.upsc.gov.in/uploads/2027/01/e-ACNotice-CGSPE-Engl-01012027.pdf"
+    ],
+    [
+     "UPSC: download e-Admit Card",
+     "https://upsconline.nic.in/"
+    ],
+    [
+     "UPSC: exam notification (PDF)",
+     "https://www.upsc.gov.in/uploads/2026/08/Notif-CGSPE-2027-Engl-020926.pdf"
+    ]
+   ],
+   "checked": "2027-01-01"
+  },
+  {
+   "id": "rssb-raj-ces-teaching-associate-2026-form-edit",
+   "tab": "state",
+   "kind": "Notice",
+   "date": "2027-01-01",
+   "title": "Raj-CES Teaching Associate 2026: edit your form on 4 and 5 January",
+   "text": "RSSB has given one more chance to correct the online form of the 3,540 Teaching Associate posts. The link will be open only from 4 January to 11:59 PM on 5 January 2027.",
+   "img": {
+    "f": "rssb-raj-ces-2026-form-edit.jpg",
+    "alt": "Raj-CES Teaching Associate 2026: form edit window on 4 and 5 January 2027"
+   },
+   "facts": [
+    [
+     "Recruitment",
+     "Raj-CES Teaching Associate (contract), 2026"
+    ],
+    [
+     "Board",
+     "RSSB, Jaipur"
+    ],
+    [
+     "Posts",
+     "3,540"
+    ],
+    [
+     "Form edit window",
+     "4 January to 5 January 2027, 11:59 PM"
+    ],
+    [
+     "Fee for editing",
+     "Rs 300"
+    ],
+    [
+     "Advertisement",
+     "No. 06/2026, dated 30 April 2026"
+    ]
+   ],
+   "body": [
+    [
+     "p",
+     "The edit window was open from 23 to 29 December 2026, but there was a technical problem. So RSSB is opening it again for two days. The board says the other conditions remain the same as in its order of 22 December."
+    ],
+    [
+     "h",
+     "What you can and cannot change"
+    ],
+    [
+     "p",
+     "You can correct most entries by paying Rs 300 online. These are locked:"
+    ],
+    [
+     "ul",
+     [
+      "Your name and your father's name",
+      "Date of birth",
+      "Photo, signature, thumb impression and handwriting sample",
+      "Educational qualification"
+     ]
+    ],
+    [
+     "p",
+     "RSSB asks you to look carefully at three entries in particular: your category, your sub-category and your marital status. A mistake in any of them can affect your result."
+    ],
+    [
+     "h",
+     "Why it is worth checking even if you feel the form is right"
+    ],
+    [
+     "p",
+     "The written exams are already over, so the next thing to come is the result. The December order says that no correction will be allowed after the edit window, and that offline requests will not be accepted. The candidate alone is responsible for any error that remains."
+    ],
+    [
+     "h",
+     "The recruitment so far"
+    ],
+    [
+     "t",
+     [
+      "Step",
+      "Date"
+     ],
+     [
+      [
+       "Advertisement",
+       "30 April 2026"
+      ],
+      [
+       "Paper I, General Knowledge",
+       "17 November 2026"
+      ],
+      [
+       "Paper II, subject papers",
+       "7 to 21 December 2026"
+      ],
+      [
+       "First edit window",
+       "23 to 29 December 2026"
+      ],
+      [
+       "Second edit window",
+       "4 and 5 January 2027"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "These are contract posts in the colleges of the Rajasthan College Education Society (Raj-CES). Take a printout or screenshot of the form after you save the change, along with the payment receipt."
+    ]
+   ],
+   "sources": [
+    [
+     "RSSB: order on the second edit window (PDF)",
+     "https://rssb.rajasthan.gov.in/storage/news_item/1798808609.pdf"
+    ],
+    [
+     "RSSB: December order with the conditions (PDF)",
+     "https://rssb.rajasthan.gov.in/storage/news_item/1798795629.pdf"
     ]
    ],
    "checked": "2027-01-01"
