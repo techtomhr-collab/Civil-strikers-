@@ -1,5 +1,5 @@
 {
- "checked": "1 January 2027, 10:10 PM",
+ "checked": "2 January 2027, 9:10 AM",
  "items": [
   {
    "id": "rrb-ntpc-graduate-cen-06-2026-cbt-2-april-2027",
@@ -5094,7 +5094,7 @@
    "sources": [
     [
      "RSSB: order on the second edit window (PDF)",
-     "https://rssb.rajasthan.gov.in/storage/news_item/1798808609.pdf"
+     "https://rssb.rajasthan.gov.in/storage/news_item/1798825655.pdf"
     ],
     [
      "RSSB: December order with the conditions (PDF)",
@@ -5102,6 +5102,214 @@
     ]
    ],
    "checked": "2027-01-01"
+  },
+  {
+   "id": "ssc-selection-post-phase-14-posts-cancelled-legal-assistant",
+   "tab": "ssc",
+   "kind": "Notice",
+   "date": "2027-01-01",
+   "title": "SSC Selection Post Phase 14: two posts cancelled, Junior Legal Assistant seats changed",
+   "text": "SSC has cancelled Canteen Attendant (NR10926) and Assistant Halwai-cum-Cook (NR11026). In Junior Legal Assistant (NR11526), OBC and SC seats have gone up and ST seats have come down.",
+   "img": {
+    "f": "ssc-selection-post-14-update.jpg",
+    "alt": "SSC Selection Post Phase 14: two posts cancelled and Junior Legal Assistant category seats changed"
+   },
+   "facts": [
+    [
+     "Exam",
+     "Selection Posts Phase-XIV/2026"
+    ],
+    [
+     "Cancelled",
+     "NR10926 and NR11026 (5 posts)"
+    ],
+    [
+     "Seats changed",
+     "NR11526, Junior Legal Assistant (29 posts)"
+    ],
+    [
+     "SSC region",
+     "Northern Region, New Delhi"
+    ],
+    [
+     "Uploaded",
+     "1 January 2027 (letters dated 30 December 2026)"
+    ]
+   ],
+   "body": [
+    [
+     "p",
+     "The computer exam for Phase 14 was held from 16 to 26 September 2026, so these changes come when candidates are waiting for the result. Check whether any of these three post codes was in your form. If not, nothing changes for you."
+    ],
+    [
+     "h",
+     "Cancelled posts"
+    ],
+    [
+     "t",
+     [
+      "Post code",
+      "Post",
+      "Pay level",
+      "Posts"
+     ],
+     [
+      [
+       "NR10926",
+       "Canteen Attendant",
+       "1",
+       "3 (UR 2, SC 1)"
+      ],
+      [
+       "NR11026",
+       "Assistant Halwai-cum-Cook",
+       "2",
+       "2 (UR 2)"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "Both were 10th pass posts in the Department of Food and Public Distribution. SSC says the department asked for them to be withdrawn for administrative reasons. There will be no selection for these two codes. The fee will not come back. The Phase 14 notice says that the fee is not refunded even when a post is cancelled."
+    ],
+    [
+     "h",
+     "Junior Legal Assistant: same total, different share"
+    ],
+    [
+     "t",
+     [
+      "Category",
+      "Earlier",
+      "Now",
+      "Change"
+     ],
+     [
+      [
+       "UR",
+       "14",
+       "14",
+       "0"
+      ],
+      [
+       "OBC",
+       "4",
+       "7",
+       "+3"
+      ],
+      [
+       "SC",
+       "2",
+       "4",
+       "+2"
+      ],
+      [
+       "ST",
+       "7",
+       "2",
+       "-5"
+      ],
+      [
+       "EWS",
+       "2",
+       "2",
+       "0"
+      ],
+      [
+       "Total",
+       "29",
+       "29",
+       "0"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "This post is in the National Company Law Tribunal, under the Ministry of Corporate Affairs. It is a graduate level post in pay level 6, for the age group of 18 to 30. One seat for OH candidates stays as it was."
+    ],
+    [
+     "p",
+     "The change is good for OBC and SC candidates. ST candidates lose five of their seven seats, so their cut-off for this post can go higher than they expected."
+    ],
+    [
+     "h",
+     "How many will be called for document scrutiny"
+    ],
+    [
+     "p",
+     "SSC also corrected its shortlisting rule on 28 December. For up to 5 posts in a category, it calls 30 candidates for each post. For more than 5 posts, it calls 15 for each post, but at least 150. With the new seats, Junior Legal Assistant works out like this:"
+    ],
+    [
+     "t",
+     [
+      "Category",
+      "Seats",
+      "Candidates to be called"
+     ],
+     [
+      [
+       "UR",
+       "14",
+       "210"
+      ],
+      [
+       "OBC",
+       "7",
+       "150"
+      ],
+      [
+       "SC",
+       "4",
+       "120"
+      ],
+      [
+       "ST",
+       "2",
+       "60"
+      ],
+      [
+       "EWS",
+       "2",
+       "60"
+      ]
+     ]
+    ],
+    [
+     "p",
+     "This is our calculation from the rule, not a list given by SSC. For ST, the same rule would have meant 150 candidates with the old seven seats."
+    ],
+    [
+     "h",
+     "If you are waiting for the Phase 14 result"
+    ],
+    [
+     "ul",
+     [
+      "The paper had a cut of half a mark for each wrong answer, and the minimum marks are 30 percent for UR, 25 for OBC and EWS and 20 for others.",
+      "Tentative answer keys came on 9 October 2026. The result is still to come.",
+      "All other post codes and conditions stay as they were in the notice of 13 April 2026."
+     ]
+    ]
+   ],
+   "sources": [
+    [
+     "SSC: cancellation notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/cancellation_notice_RHQ2026_01012027.pdf"
+    ],
+    [
+     "SSC: Junior Legal Assistant corrigendum (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_RHQ2026_01012027.pdf"
+    ],
+    [
+     "SSC: shortlisting rule, 28 December (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_selectionposts2026_28122026.pdf"
+    ],
+    [
+     "SSC: Phase-XIV notice (PDF)",
+     "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_RHQ_2026_phase_xiv.pdf"
+    ]
+   ],
+   "checked": "2027-01-02"
   }
  ]
 }
